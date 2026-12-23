@@ -1,27 +1,50 @@
-# ChessCam for Android
+<div align="center">
 
+<table>
+  <tr>
+    <td align=center>
+      <img src="https://github.com/user-attachments/assets/f7e73c25-36f6-42b7-aae9-e970e7bcebeb" alt="ChessCam" width="512">
+    </td>
+  </tr>
+</table>
+
+[![Discord](https://img.shields.io/badge/Discord-00c8d6?logo=discord&logoColor=white&style=flat)](https://discord.gg/3yQth8YBp8)
 [![Check](https://github.com/Pbatch/ChessCamAndroid/actions/workflows/check.yml/badge.svg)](https://github.com/Pbatch/ChessCamAndroid/actions/workflows/check.yml)
+[![Licence: AGPL-3.0](https://img.shields.io/badge/licence-AGPL--3.0-blue?style=flat)](LICENSE.md)
+[![Hugging Face model](https://img.shields.io/badge/%F0%9F%A4%97%20model-chesscam--mobilenetv4-ffd21e?style=flat)](https://huggingface.co/PBatch23888/chesscam-mobilenetv4)
 
-A native Android port of [ChessCam](https://github.com/Pbatch/ChessCam): point your phone at a real chess board and get
-the moves as they're played.
+Replace Chess eBoards with your phone camera: the native Android version of [ChessCam](https://github.com/Pbatch/ChessCam).
 
-* **Record** a game with the camera
-* **Upload** a video of a game and turn it into a PGN
-* **Play** your Lichess games on a real board
-* **Broadcast** a game to Lichess as you play
+Do you have ideas, bugs to report or training footage? Join our [Discord Server](https://discord.gg/3yQth8YBp8).
+
+</div>
+
+## Features
+
+* **Record**: point your camera at the board and the moves are recorded as you play
+* **Upload**: turn a video of a game into a PGN
+* **Play**: play your Lichess games on a real board
+* **Broadcast**: stream a game to Lichess as you play
+* **Evaluation**: see Stockfish's evaluation beside the video (on for Upload, off by default for Record and Broadcast,
+  never shown in Play)
 * Copy or share the PGN, open it in Lichess, or add it to a study
 
-## How it works
+Unlike the web app, it can't yet choose between several back cameras, only switch between back and front.
 
-| Part | What does it |
-|---|---|
-| Camera and video | CameraX, and Media3 for files (`ui/Feeds.kt`, `mode/VideoPlayer.kt`) |
-| Reading the board | [v6 static INT8](https://huggingface.co/PBatch23888/chesscam-mobilenetv4) on LiteRT's CPU runtime with 4 threads (`vision/PieceModel.kt`) |
-| Finding the board, tracking moves, PGN | `chesscam-core`, the Rust core of [ChessCamRecorder](https://github.com/Pbatch/ChessCamRecorder), which the web app also runs |
-| The loop between them | `recorder/Recorder.kt`, a port of the recorder's `recorder.ts` |
-| Lichess | `lichess/`, `mode/PlayController.kt`, `mode/BroadcastController.kt` |
+## Model
 
-The model runs on the CPU because LiteRT's GPU runtime can't compile the INT8 file.
+The model is the static INT8 version of ChessCam's v6 model, published on
+[Hugging Face](https://huggingface.co/PBatch23888/chesscam-mobilenetv4). It runs on the CPU with LiteRT, because LiteRT's
+GPU runtime can't compile the INT8 file.
+
+## Tracker
+
+Finding the board, tracking the moves and writing the PGN are done by the Rust core of
+[ChessCamRecorder](https://github.com/Pbatch/ChessCamRecorder), which the web app also runs.
+
+## Engine
+
+The evaluation comes from Stockfish 19 with its small network, built from the same source as the web app's engine.
 
 ## Build
 
@@ -49,15 +72,14 @@ to try on a phone.
 The build downloads the model from a pinned Hugging Face commit and checks its hash. To change the model, edit the top of
 `app/build.gradle.kts`.
 
+Stockfish is committed ready-built, in `app/src/main/jniLibs`. `scripts/build-stockfish.sh` rebuilds it from a pinned
+commit of [stockfish.js](https://github.com/nmrugg/stockfish.js), and needs the NDK.
+
 Translations come from the web app: run `scripts/sync_strings.py` with ChessCam checked out next to this repo.
-
-## Not ported
-
-* Stockfish's evaluation bar
-* The FAQ
-* Choosing between several back cameras (it switches between back and front)
+The FAQ's do too, but for the answers that differ here, which are in each language's `strings_app.xml`
+with the app's other strings of its own, and are edited by hand.
 
 ## Licence
 
 AGPL-3.0, as ChessCam is: see [LICENSE.md](LICENSE.md). The model has its own licence, which is packed into the app with
-it.
+it. Stockfish is GPL-3.0, and its licence is packed in too.

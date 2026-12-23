@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam không thể tải mô hình nhận dạng bàn cờ (%1$s).</string>
+    <string name="app_retry">Thử lại</string>
+    <string name="app_cameraPermission">ChessCam cần máy ảnh để nhìn thấy bàn cờ. Nếu thông báo này cứ xuất hiện, hãy cho phép trong phần cài đặt của ứng dụng.</string>
+    <string name="app_allowCamera">Cho phép máy ảnh</string>
+    <string name="app_openSettings">Mở cài đặt</string>
+    <string name="app_switchCamera">Đổi máy ảnh</string>
+    <string name="app_findingBoard">Đang tìm bàn cờ…</string>
+    <string name="app_sharePgn">Chia sẻ PGN</string>
+    <string name="app_noGames">Không có ván cờ nào đang diễn ra</string>
+    <string name="app_illegalMove">Lichess đã gửi %1$s, nước đi không hợp lệ ở đây</string>
+    <string name="app_signedInAs">Đã đăng nhập với tên %1$s</string>
+    <string name="app_engineFailed">Không thể chạy Stockfish trên điện thoại này.</string>
+    <string name="app_faq_videos">Có. &lt;videos&gt;Danh sách phát \"How to use ChessCam\"&lt;/videos&gt; trên YouTube có một video ngắn cho mỗi chế độ. Các video quay ứng dụng web, nên một số nút ở đây trông khác.</string>
+    <string name="app_faq_cameraFound">ChessCam tự tìm bàn cờ. Khi đã tìm thấy, một khung sẽ được vẽ quanh bàn cờ trên video.</string>
+    <string name="app_faq_cameraSwitch">Để chuyển giữa máy ảnh sau và máy ảnh trước, nhấn &lt;b&gt;Đổi máy ảnh&lt;/b&gt; khi đang tạm dừng nhận dạng.</string>
+    <string name="app_faq_recordOpen">Nhấn &lt;b&gt;Ghi&lt;/b&gt; trên trang chủ.</string>
+    <string name="app_faq_recordStart">Nhấn &lt;b&gt;Ghi&lt;/b&gt; bên dưới video để bắt đầu ghi. Nhấn &lt;b&gt;Tạm dừng&lt;/b&gt; để tạm dừng.</string>
+    <string name="app_faq_recordReset">Để bắt đầu lại từ đầu, nhấn &lt;b&gt;Đặt lại về thế cờ ban đầu&lt;/b&gt; bên dưới video, rồi nhấn lần nữa để xác nhận.</string>
+    <string name="app_faq_uploadOpen">Nhấn &lt;b&gt;Tải lên&lt;/b&gt; trên trang chủ.</string>
+    <string name="app_faq_uploadChoose">Nhấn &lt;b&gt;Chọn video&lt;/b&gt; và chọn video ván cờ. Mọi định dạng mà điện thoại của bạn phát được đều sẽ hoạt động.</string>
+    <string name="app_faq_uploadStart">Nhấn &lt;b&gt;Phát&lt;/b&gt; bên dưới video để bắt đầu nhận dạng nước đi.</string>
+    <string name="app_faq_uploadSeek">Dùng thanh tua để tua video. &lt;b&gt;Đặt lại về thế cờ ban đầu&lt;/b&gt; đặt lại ván cờ mà không thay đổi vị trí của video.</string>
+    <string name="app_faq_uploadEval">Thanh bên cạnh video hiển thị đánh giá thế cờ của Stockfish. Nó bật khi bạn mở Tải lên, và tắt khi bạn mở Ghi hoặc Phát sóng, vì người chơi tại bàn có thể nhìn thấy. Bật tắt nó bằng &lt;b&gt;Đánh giá của engine&lt;/b&gt; bên dưới bàn cờ. Nó không bao giờ hiện khi chơi trên Lichess.</string>
+    <string name="app_faq_playOpen">Nhấn &lt;b&gt;Chơi&lt;/b&gt; trên trang chủ. Đăng nhập bằng Lichess nếu được yêu cầu.</string>
+    <string name="app_faq_playStart">Nhấn &lt;b&gt;Bắt đầu nhận dạng&lt;/b&gt; bên dưới video.</string>
+    <string name="app_faq_broadcastOpen">Nhấn &lt;b&gt;Phát sóng&lt;/b&gt; trên trang chủ. Đăng nhập bằng Lichess nếu được yêu cầu.</string>
+    <string name="app_faq_broadcastStart">Nhấn &lt;b&gt;Ghi&lt;/b&gt; bên dưới video để bắt đầu phát sóng.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Chia sẻ PGN&lt;/b&gt; gửi ván cờ sang ứng dụng khác.</string>
+    <string name="app_faq_exportIntro">Sau khi ghi hoặc tải lên một ván cờ, nhấn &lt;b&gt;Lichess&lt;/b&gt;, bên dưới &lt;b&gt;Sao chép PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Mở trên Lichess&lt;/b&gt; nhập ván cờ vào Lichess và mở trong trình duyệt. Bạn không cần đăng nhập.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Thêm vào nghiên cứu&lt;/b&gt; lưu ván cờ vào một nghiên cứu Lichess của bạn, đặt tên theo ngày giờ hiện tại. Hãy đăng nhập bằng Lichess trước, từ cùng menu này hoặc trang chủ. Nếu không có nghiên cứu nào, hãy tạo một cái trên trang Lichess.</string>
+    <string name="app_faq_offline">Có. Ghi và Tải lên hoạt động không cần kết nối. Chơi, phát sóng và gửi ván cờ lên Lichess cần kết nối, nhưng bạn vẫn có thể sao chép PGN.</string>
+</resources>

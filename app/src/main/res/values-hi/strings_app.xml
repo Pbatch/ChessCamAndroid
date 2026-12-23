@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam अपना बोर्ड पहचानने वाला मॉडल लोड नहीं कर सका (%1$s)।</string>
+    <string name="app_retry">फिर से कोशिश करें</string>
+    <string name="app_cameraPermission">बोर्ड देखने के लिए ChessCam को कैमरा चाहिए। अगर यह बार-बार दिखे, तो ऐप की सेटिंग में इसकी अनुमति दें।</string>
+    <string name="app_allowCamera">कैमरे की अनुमति दें</string>
+    <string name="app_openSettings">सेटिंग खोलें</string>
+    <string name="app_switchCamera">कैमरा बदलें</string>
+    <string name="app_findingBoard">बोर्ड ढूँढा जा रहा है…</string>
+    <string name="app_sharePgn">PGN शेयर करें</string>
+    <string name="app_noGames">कोई गेम जारी नहीं है</string>
+    <string name="app_illegalMove">Lichess ने %1$s भेजा, जो यहाँ अवैध है</string>
+    <string name="app_signedInAs">%1$s के रूप में साइन इन हैं</string>
+    <string name="app_engineFailed">इस फ़ोन पर Stockfish नहीं चल सका।</string>
+    <string name="app_faq_videos">हाँ। YouTube पर &lt;videos&gt;\"How to use ChessCam\" प्लेलिस्ट&lt;/videos&gt; में हर मोड के लिए एक छोटा वीडियो है। वीडियो में वेब ऐप दिखाया गया है, इसलिए यहाँ कुछ बटन अलग दिखते हैं।</string>
+    <string name="app_faq_cameraFound">ChessCam बोर्ड को अपने आप ढूँढ लेता है। मिलने के बाद वीडियो में उसके चारों ओर एक बॉक्स बन जाता है।</string>
+    <string name="app_faq_cameraSwitch">पीछे और सामने वाले कैमरे के बीच बदलने के लिए, पहचान रुकी होने पर &lt;b&gt;कैमरा बदलें&lt;/b&gt; पर टैप करें।</string>
+    <string name="app_faq_recordOpen">होम पेज पर &lt;b&gt;रिकॉर्ड&lt;/b&gt; पर टैप करें।</string>
+    <string name="app_faq_recordStart">रिकॉर्डिंग शुरू करने के लिए वीडियो के नीचे &lt;b&gt;रिकॉर्ड करें&lt;/b&gt; पर टैप करें। रोकने के लिए &lt;b&gt;रोकें&lt;/b&gt; पर टैप करें।</string>
+    <string name="app_faq_recordReset">बिल्कुल शुरू से फिर शुरू करने के लिए वीडियो के नीचे &lt;b&gt;शुरुआती पोज़िशन पर रीसेट करें&lt;/b&gt; पर टैप करें, फिर पुष्टि के लिए दोबारा टैप करें।</string>
+    <string name="app_faq_uploadOpen">होम पेज पर &lt;b&gt;अपलोड&lt;/b&gt; पर टैप करें।</string>
+    <string name="app_faq_uploadChoose">&lt;b&gt;वीडियो चुनें&lt;/b&gt; पर टैप करें और गेम का वीडियो चुनें। आपका फ़ोन जो भी फ़ॉर्मैट चला सकता है, वह काम करना चाहिए।</string>
+    <string name="app_faq_uploadStart">चालें पहचानना शुरू करने के लिए वीडियो के नीचे &lt;b&gt;चलाएँ&lt;/b&gt; पर टैप करें।</string>
+    <string name="app_faq_uploadSeek">वीडियो में आगे-पीछे जाने के लिए सीक बार इस्तेमाल करें। &lt;b&gt;शुरुआती पोज़िशन पर रीसेट करें&lt;/b&gt; वीडियो की जगह बदले बिना गेम को रीसेट करता है।</string>
+    <string name="app_faq_uploadEval">वीडियो के बगल वाली पट्टी पोज़िशन का Stockfish मूल्यांकन दिखाती है। अपलोड खोलने पर यह चालू रहती है, और रिकॉर्ड या ब्रॉडकास्ट खोलने पर बंद, क्योंकि बोर्ड पर बैठे खिलाड़ी इसे देख सकते हैं। इसे बोर्ड के नीचे &lt;b&gt;इंजन मूल्यांकन&lt;/b&gt; से बदलें। Lichess पर खेलते समय यह कभी नहीं दिखती।</string>
+    <string name="app_faq_playOpen">होम पेज पर &lt;b&gt;खेलें&lt;/b&gt; पर टैप करें। कहे जाने पर Lichess से साइन इन करें।</string>
+    <string name="app_faq_playStart">वीडियो के नीचे &lt;b&gt;पहचानना शुरू करें&lt;/b&gt; पर टैप करें।</string>
+    <string name="app_faq_broadcastOpen">होम पेज पर &lt;b&gt;ब्रॉडकास्ट&lt;/b&gt; पर टैप करें। कहे जाने पर Lichess से साइन इन करें।</string>
+    <string name="app_faq_broadcastStart">ब्रॉडकास्ट शुरू करने के लिए वीडियो के नीचे &lt;b&gt;रिकॉर्ड करें&lt;/b&gt; पर टैप करें।</string>
+    <string name="app_faq_saveShare">&lt;b&gt;PGN शेयर करें&lt;/b&gt; गेम को किसी दूसरे ऐप में भेजता है।</string>
+    <string name="app_faq_exportIntro">गेम रिकॉर्ड या अपलोड करने के बाद, &lt;b&gt;PGN कॉपी करें&lt;/b&gt; के नीचे &lt;b&gt;Lichess&lt;/b&gt; पर टैप करें:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Lichess में खोलें&lt;/b&gt; गेम को Lichess पर इम्पोर्ट करके आपके ब्राउज़र में खोलता है। इसके लिए साइन इन की ज़रूरत नहीं है।</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;स्टडी में जोड़ें&lt;/b&gt; गेम को आपकी किसी Lichess स्टडी में, मौजूदा तारीख़ और समय के नाम से, सेव करता है। पहले उसी मेन्यू या होम पेज से Lichess में साइन इन करें। अगर कोई स्टडी नहीं दिखती, तो Lichess वेबसाइट पर एक बनाएँ।</string>
+    <string name="app_faq_offline">हाँ। रिकॉर्ड और अपलोड बिना कनेक्शन के काम करते हैं। खेलने, ब्रॉडकास्ट करने और गेम Lichess पर भेजने के लिए कनेक्शन चाहिए, लेकिन PGN आप फिर भी कॉपी कर सकते हैं।</string>
+</resources>

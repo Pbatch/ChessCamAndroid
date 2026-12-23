@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam nemohl načíst model pro rozpoznávání šachovnice (%1$s).</string>
+    <string name="app_retry">Zkusit znovu</string>
+    <string name="app_cameraPermission">ChessCam potřebuje kameru, aby viděl šachovnici. Pokud se tato zpráva stále zobrazuje, povol ji v nastavení aplikace.</string>
+    <string name="app_allowCamera">Povolit kameru</string>
+    <string name="app_openSettings">Otevřít nastavení</string>
+    <string name="app_switchCamera">Přepnout kameru</string>
+    <string name="app_findingBoard">Hledá se šachovnice…</string>
+    <string name="app_sharePgn">Sdílet PGN</string>
+    <string name="app_noGames">Žádné rozehrané partie</string>
+    <string name="app_illegalMove">Lichess poslal tah %1$s, který tu není možný</string>
+    <string name="app_signedInAs">Přihlášen jako %1$s</string>
+    <string name="app_engineFailed">Na tomto telefonu nelze spustit Stockfish.</string>
+    <string name="app_faq_videos">Ano. &lt;videos&gt;Playlist „How to use ChessCam“&lt;/videos&gt; na YouTube obsahuje krátké video ke každému režimu. Videa ukazují webovou aplikaci, takže některá tlačítka tu vypadají jinak.</string>
+    <string name="app_faq_cameraFound">ChessCam najde šachovnici sám. Jakmile ji najde, zobrazí se kolem ní ve videu rámeček.</string>
+    <string name="app_faq_cameraSwitch">Mezi zadní a přední kamerou přepneš tlačítkem &lt;b&gt;Přepnout kameru&lt;/b&gt;, když je rozpoznávání pozastavené.</string>
+    <string name="app_faq_recordOpen">Klepni na &lt;b&gt;Nahrávat&lt;/b&gt; na úvodní stránce.</string>
+    <string name="app_faq_recordStart">Nahrávání spustíš klepnutím na &lt;b&gt;Nahrávat&lt;/b&gt; pod videem. Klepnutím na &lt;b&gt;Pozastavit&lt;/b&gt; ho pozastavíš.</string>
+    <string name="app_faq_recordReset">Chceš-li začít znovu od začátku, klepni pod videem na &lt;b&gt;Vrátit na výchozí pozici&lt;/b&gt; a dalším klepnutím to potvrď.</string>
+    <string name="app_faq_uploadOpen">Klepni na &lt;b&gt;Nahrát&lt;/b&gt; na úvodní stránce.</string>
+    <string name="app_faq_uploadChoose">Klepni na &lt;b&gt;Vybrat video&lt;/b&gt; a vyber video partie. Měl by fungovat každý formát, který tvůj telefon umí přehrát.</string>
+    <string name="app_faq_uploadStart">Klepnutím na &lt;b&gt;Přehrát&lt;/b&gt; pod videem spustíš rozpoznávání tahů.</string>
+    <string name="app_faq_uploadSeek">Videem se posouvej posuvníkem. &lt;b&gt;Vrátit na výchozí pozici&lt;/b&gt; vrátí partii na začátek, aniž by se video posunulo.</string>
+    <string name="app_faq_uploadEval">Pruh vedle videa ukazuje hodnocení pozice od Stockfishe. Je zapnutý, když otevřeš Nahrát, a vypnutý, když otevřeš Nahrávat nebo Přenos, protože by ho hráči u šachovnice mohli vidět. Přepni ho přes &lt;b&gt;Hodnocení motoru&lt;/b&gt; pod šachovnicí. Při hře na Lichess se nikdy nezobrazuje.</string>
+    <string name="app_faq_playOpen">Klepni na &lt;b&gt;Hrát&lt;/b&gt; na úvodní stránce. Pokud budeš vyzván, přihlas se přes Lichess.</string>
+    <string name="app_faq_playStart">Klepni na &lt;b&gt;Začít rozpoznávat&lt;/b&gt; pod videem.</string>
+    <string name="app_faq_broadcastOpen">Klepni na &lt;b&gt;Přenos&lt;/b&gt; na úvodní stránce. Pokud budeš vyzván, přihlas se přes Lichess.</string>
+    <string name="app_faq_broadcastStart">Vysílání spustíš klepnutím na &lt;b&gt;Nahrávat&lt;/b&gt; pod videem.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Sdílet PGN&lt;/b&gt; pošle partii do jiné aplikace.</string>
+    <string name="app_faq_exportIntro">Po nahrání partie kamerou nebo z videa klepni na &lt;b&gt;Lichess&lt;/b&gt; pod tlačítkem &lt;b&gt;Kopírovat PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Otevřít na Lichess&lt;/b&gt; importuje partii na Lichess a otevře ji v prohlížeči. Přihlašovat se nemusíš.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Přidat do studie&lt;/b&gt; uloží partii do jedné z tvých studií na Lichess, pojmenovanou podle aktuálního data a času. Nejdřív se přihlas přes Lichess ve stejné nabídce nebo na úvodní stránce. Pokud se žádné studie nezobrazí, vytvoř nějakou na webu Lichess.</string>
+    <string name="app_faq_offline">Ano. Nahrávat i Nahrát fungují bez připojení. Hraní, přenos a posílání partií na Lichess připojení vyžadují, ale PGN můžeš zkopírovat vždycky.</string>
+</resources>

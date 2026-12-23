@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">O ChessCam não conseguiu carregar o modelo de reconhecimento do tabuleiro (%1$s).</string>
+    <string name="app_retry">Tentar de novo</string>
+    <string name="app_cameraPermission">O ChessCam precisa da câmera para ver o tabuleiro. Se esta mensagem continuar aparecendo, permita a câmera nas configurações do app.</string>
+    <string name="app_allowCamera">Permitir câmera</string>
+    <string name="app_openSettings">Abrir configurações</string>
+    <string name="app_switchCamera">Trocar câmera</string>
+    <string name="app_findingBoard">Procurando o tabuleiro…</string>
+    <string name="app_sharePgn">Compartilhar PGN</string>
+    <string name="app_noGames">Nenhuma partida em andamento</string>
+    <string name="app_illegalMove">O Lichess enviou %1$s, que é ilegal aqui</string>
+    <string name="app_signedInAs">Conectado como %1$s</string>
+    <string name="app_engineFailed">Não foi possível executar o Stockfish neste celular.</string>
+    <string name="app_faq_videos">Sim. A &lt;videos&gt;playlist \"How to use ChessCam\"&lt;/videos&gt; no YouTube tem um vídeo curto para cada modo. Os vídeos mostram o app web, então alguns botões são diferentes aqui.</string>
+    <string name="app_faq_cameraFound">O ChessCam encontra o tabuleiro sozinho. Depois disso, um quadro é desenhado em volta dele no vídeo.</string>
+    <string name="app_faq_cameraSwitch">Para alternar entre as câmeras traseira e frontal, toque em &lt;b&gt;Trocar câmera&lt;/b&gt; com a detecção pausada.</string>
+    <string name="app_faq_recordOpen">Toque em &lt;b&gt;Gravar&lt;/b&gt; na página inicial.</string>
+    <string name="app_faq_recordStart">Toque em &lt;b&gt;Gravar&lt;/b&gt; abaixo do vídeo para começar a gravar. Toque em &lt;b&gt;Pausar&lt;/b&gt; para pausar.</string>
+    <string name="app_faq_recordReset">Para recomeçar do início, toque em &lt;b&gt;Voltar à posição inicial&lt;/b&gt; abaixo do vídeo e toque de novo para confirmar.</string>
+    <string name="app_faq_uploadOpen">Toque em &lt;b&gt;Enviar&lt;/b&gt; na página inicial.</string>
+    <string name="app_faq_uploadChoose">Toque em &lt;b&gt;Escolher vídeo&lt;/b&gt; e selecione um vídeo da partida. Qualquer formato que seu celular reproduza deve funcionar.</string>
+    <string name="app_faq_uploadStart">Toque em &lt;b&gt;Reproduzir&lt;/b&gt; abaixo do vídeo para começar a detectar lances.</string>
+    <string name="app_faq_uploadSeek">Use a barra de progresso para avançar no vídeo. &lt;b&gt;Voltar à posição inicial&lt;/b&gt; reinicia a partida sem mover o vídeo.</string>
+    <string name="app_faq_uploadEval">A barra ao lado do vídeo mostra a avaliação da posição pelo Stockfish. Ela fica ligada ao abrir Enviar e desligada ao abrir Gravar ou Transmitir, já que os jogadores no tabuleiro poderiam vê-la. Altere-a em &lt;b&gt;Avaliação do motor&lt;/b&gt; abaixo do tabuleiro. Ela nunca aparece ao jogar no Lichess.</string>
+    <string name="app_faq_playOpen">Toque em &lt;b&gt;Jogar&lt;/b&gt; na página inicial. Entre com o Lichess se for solicitado.</string>
+    <string name="app_faq_playStart">Toque em &lt;b&gt;Começar a detectar&lt;/b&gt; abaixo do vídeo.</string>
+    <string name="app_faq_broadcastOpen">Toque em &lt;b&gt;Transmitir&lt;/b&gt; na página inicial. Entre com o Lichess se for solicitado.</string>
+    <string name="app_faq_broadcastStart">Toque em &lt;b&gt;Gravar&lt;/b&gt; abaixo do vídeo para começar a transmitir.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Compartilhar PGN&lt;/b&gt; envia a partida para outro app.</string>
+    <string name="app_faq_exportIntro">Depois de gravar ou enviar uma partida, toque em &lt;b&gt;Lichess&lt;/b&gt;, abaixo de &lt;b&gt;Copiar PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Abrir no Lichess&lt;/b&gt; importa a partida para o Lichess e a abre no navegador. Não é preciso entrar.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Adicionar a um estudo&lt;/b&gt; salva a partida em um dos seus estudos do Lichess, com o nome da data e hora atuais. Entre com o Lichess antes, pelo mesmo menu ou pela página inicial. Se nenhum estudo aparecer, crie um no site do Lichess.</string>
+    <string name="app_faq_offline">Sim. Gravar e Enviar funcionam sem conexão. Jogar, transmitir e enviar partidas ao Lichess precisam de conexão, mas você ainda pode copiar o PGN.</string>
+</resources>

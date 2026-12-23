@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam kon het model voor bordherkenning niet laden (%1$s).</string>
+    <string name="app_retry">Opnieuw proberen</string>
+    <string name="app_cameraPermission">ChessCam heeft de camera nodig om het bord te zien. Blijft deze melding verschijnen, sta de camera dan toe in de instellingen van de app.</string>
+    <string name="app_allowCamera">Camera toestaan</string>
+    <string name="app_openSettings">Instellingen openen</string>
+    <string name="app_switchCamera">Camera wisselen</string>
+    <string name="app_findingBoard">Bord zoeken…</string>
+    <string name="app_sharePgn">PGN delen</string>
+    <string name="app_noGames">Geen lopende partijen</string>
+    <string name="app_illegalMove">Lichess stuurde %1$s, wat hier niet toegestaan is</string>
+    <string name="app_signedInAs">Ingelogd als %1$s</string>
+    <string name="app_engineFailed">Stockfish kan niet worden uitgevoerd op deze telefoon.</string>
+    <string name="app_faq_videos">Ja. De &lt;videos&gt;afspeellijst \"How to use ChessCam\"&lt;/videos&gt; op YouTube heeft een korte video voor elke modus. De video\'s tonen de webapp, dus sommige knoppen zien er hier anders uit.</string>
+    <string name="app_faq_cameraFound">ChessCam vindt het bord zelf. Zodra het gevonden is, wordt er in de video een kader omheen getekend.</string>
+    <string name="app_faq_cameraSwitch">Tik op &lt;b&gt;Camera wisselen&lt;/b&gt; terwijl de herkenning gepauzeerd is om te wisselen tussen de camera aan de achterkant en de voorkant.</string>
+    <string name="app_faq_recordOpen">Tik op &lt;b&gt;Opnemen&lt;/b&gt; op de startpagina.</string>
+    <string name="app_faq_recordStart">Tik op &lt;b&gt;Opnemen&lt;/b&gt; onder de video om de opname te starten. Tik op &lt;b&gt;Pauzeren&lt;/b&gt; om te pauzeren.</string>
+    <string name="app_faq_recordReset">Om helemaal opnieuw te beginnen, tik je op &lt;b&gt;Terugzetten naar de beginstelling&lt;/b&gt; onder de video en daarna nogmaals om te bevestigen.</string>
+    <string name="app_faq_uploadOpen">Tik op &lt;b&gt;Uploaden&lt;/b&gt; op de startpagina.</string>
+    <string name="app_faq_uploadChoose">Tik op &lt;b&gt;Video kiezen&lt;/b&gt; en kies een video van de partij. Elk formaat dat je telefoon kan afspelen, zou moeten werken.</string>
+    <string name="app_faq_uploadStart">Tik op &lt;b&gt;Afspelen&lt;/b&gt; onder de video om de zetherkenning te starten.</string>
+    <string name="app_faq_uploadSeek">Gebruik de tijdbalk om door de video te springen. &lt;b&gt;Terugzetten naar de beginstelling&lt;/b&gt; zet de partij terug zonder de video te verplaatsen.</string>
+    <string name="app_faq_uploadEval">De balk naast de video toont de evaluatie van de stelling door Stockfish. Hij staat aan als je Uploaden opent, en uit als je Opnemen of Uitzenden opent, omdat de spelers aan het bord hem zouden kunnen zien. Zet hem aan of uit met &lt;b&gt;Engine-evaluatie&lt;/b&gt; onder het bord. Tijdens spelen op Lichess wordt hij nooit getoond.</string>
+    <string name="app_faq_playOpen">Tik op &lt;b&gt;Spelen&lt;/b&gt; op de startpagina. Log in met Lichess als daarom gevraagd wordt.</string>
+    <string name="app_faq_playStart">Tik op &lt;b&gt;Herkenning starten&lt;/b&gt; onder de video.</string>
+    <string name="app_faq_broadcastOpen">Tik op &lt;b&gt;Uitzenden&lt;/b&gt; op de startpagina. Log in met Lichess als daarom gevraagd wordt.</string>
+    <string name="app_faq_broadcastStart">Tik op &lt;b&gt;Opnemen&lt;/b&gt; onder de video om de uitzending te starten.</string>
+    <string name="app_faq_saveShare">Met &lt;b&gt;PGN delen&lt;/b&gt; stuur je de partij naar een andere app.</string>
+    <string name="app_faq_exportIntro">Tik na het opnemen of uploaden van een partij op &lt;b&gt;Lichess&lt;/b&gt;, onder &lt;b&gt;PGN kopiëren&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Openen in Lichess&lt;/b&gt; importeert de partij in Lichess en opent hem in je browser. Je hoeft niet in te loggen.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Toevoegen aan een studie&lt;/b&gt; slaat de partij op in een van je Lichess-studies, met de huidige datum en tijd als naam. Log eerst via hetzelfde menu of de startpagina in met Lichess. Als er geen studies in de lijst staan, maak er dan een op de website van Lichess.</string>
+    <string name="app_faq_offline">Ja. Opnemen en Uploaden werken zonder verbinding. Spelen, uitzenden en partijen naar Lichess sturen hebben wel een verbinding nodig, maar je kunt de PGN altijd kopiëren.</string>
+</resources>

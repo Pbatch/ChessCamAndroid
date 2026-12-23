@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam は盤の認識モデルを読み込めませんでした (%1$s)。</string>
+    <string name="app_retry">再試行</string>
+    <string name="app_cameraPermission">ChessCam が盤を見るにはカメラが必要です。この表示が何度も出る場合は、アプリの設定で許可してください。</string>
+    <string name="app_allowCamera">カメラを許可</string>
+    <string name="app_openSettings">設定を開く</string>
+    <string name="app_switchCamera">カメラを切り替え</string>
+    <string name="app_findingBoard">盤を探しています…</string>
+    <string name="app_sharePgn">PGN を共有</string>
+    <string name="app_noGames">進行中の対局はありません</string>
+    <string name="app_illegalMove">Lichess から %1$s が送られましたが、この局面では反則手です</string>
+    <string name="app_signedInAs">%1$s としてログイン中</string>
+    <string name="app_engineFailed">このスマートフォンでは Stockfish を実行できません。</string>
+    <string name="app_faq_videos">はい。YouTube の&lt;videos&gt;「How to use ChessCam」再生リスト&lt;/videos&gt;に、各モードの短い動画があります。動画はウェブアプリのものなので、一部のボタンはここでは異なります。</string>
+    <string name="app_faq_cameraFound">ChessCam は盤を自動で見つけます。見つかると、動画の盤の周りに枠が表示されます。</string>
+    <string name="app_faq_cameraSwitch">背面カメラと前面カメラを切り替えるには、検出の一時停止中に&lt;b&gt;カメラを切り替え&lt;/b&gt;をタップします。</string>
+    <string name="app_faq_recordOpen">ホームで&lt;b&gt;記録&lt;/b&gt;をタップします。</string>
+    <string name="app_faq_recordStart">動画の下の&lt;b&gt;記録&lt;/b&gt;をタップして記録を開始します。&lt;b&gt;一時停止&lt;/b&gt;をタップすると一時停止します。</string>
+    <string name="app_faq_recordReset">最初からやり直すには、動画の下の&lt;b&gt;開始局面にリセット&lt;/b&gt;をタップし、もう一度タップして確定します。</string>
+    <string name="app_faq_uploadOpen">ホームで&lt;b&gt;アップロード&lt;/b&gt;をタップします。</string>
+    <string name="app_faq_uploadChoose">&lt;b&gt;動画を選択&lt;/b&gt;をタップして対局の動画を選びます。スマートフォンで再生できる形式なら使えるはずです。</string>
+    <string name="app_faq_uploadStart">動画の下の&lt;b&gt;再生&lt;/b&gt;をタップして指し手の検出を開始します。</string>
+    <string name="app_faq_uploadSeek">シークバーで動画を飛ばせます。&lt;b&gt;開始局面にリセット&lt;/b&gt;は、動画の位置を変えずに対局をリセットします。</string>
+    <string name="app_faq_uploadEval">動画の横のバーは Stockfish による局面の評価を示します。アップロードを開いたときはオン、記録や配信を開いたときは盤の前のプレイヤーに見えてしまうためオフです。盤の下の&lt;b&gt;エンジン評価&lt;/b&gt;で切り替えられます。Lichess で対局中は表示されません。</string>
+    <string name="app_faq_playOpen">ホームで&lt;b&gt;対局&lt;/b&gt;をタップします。求められたら Lichess でログインします。</string>
+    <string name="app_faq_playStart">動画の下の&lt;b&gt;検出を開始&lt;/b&gt;をタップします。</string>
+    <string name="app_faq_broadcastOpen">ホームで&lt;b&gt;配信&lt;/b&gt;をタップします。求められたら Lichess でログインします。</string>
+    <string name="app_faq_broadcastStart">動画の下の&lt;b&gt;記録&lt;/b&gt;をタップして配信を開始します。</string>
+    <string name="app_faq_saveShare">&lt;b&gt;PGN を共有&lt;/b&gt;を使うと、対局を別のアプリに送れます。</string>
+    <string name="app_faq_exportIntro">対局を記録またはアップロードした後、&lt;b&gt;PGN をコピー&lt;/b&gt;の下の&lt;b&gt;Lichess&lt;/b&gt;をタップします。</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Lichess で開く&lt;/b&gt;は対局を Lichess にインポートし、ブラウザで開きます。ログインは不要です。</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;スタディに追加&lt;/b&gt;は対局を Lichess のスタディの 1 つに、現在の日時を名前にして保存します。先に同じメニューかホームから Lichess でログインしてください。スタディが表示されない場合は、Lichess のサイトで作成してください。</string>
+    <string name="app_faq_offline">はい。記録とアップロードは接続なしで使えます。対局、配信、Lichess への送信には接続が必要ですが、PGN のコピーはいつでもできます。</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam no pudo cargar su modelo de reconocimiento del tablero (%1$s).</string>
+    <string name="app_retry">Reintentar</string>
+    <string name="app_cameraPermission">ChessCam necesita la cámara para ver el tablero. Si este mensaje sigue apareciendo, permítela en los ajustes de la aplicación.</string>
+    <string name="app_allowCamera">Permitir cámara</string>
+    <string name="app_openSettings">Abrir ajustes</string>
+    <string name="app_switchCamera">Cambiar cámara</string>
+    <string name="app_findingBoard">Buscando el tablero…</string>
+    <string name="app_sharePgn">Compartir PGN</string>
+    <string name="app_noGames">No hay partidas en curso</string>
+    <string name="app_illegalMove">Lichess envió %1$s, que aquí es ilegal</string>
+    <string name="app_signedInAs">Sesión iniciada como %1$s</string>
+    <string name="app_engineFailed">No se puede ejecutar Stockfish en este teléfono.</string>
+    <string name="app_faq_videos">Sí. La &lt;videos&gt;lista «How to use ChessCam»&lt;/videos&gt; de YouTube tiene un video corto para cada modo. Los videos muestran la aplicación web, así que algunos botones son distintos aquí.</string>
+    <string name="app_faq_cameraFound">ChessCam encuentra el tablero por sí solo. Cuando lo encuentra, dibuja un recuadro a su alrededor en el video.</string>
+    <string name="app_faq_cameraSwitch">Para alternar entre la cámara trasera y la frontal, pulsa &lt;b&gt;Cambiar cámara&lt;/b&gt; con la detección en pausa.</string>
+    <string name="app_faq_recordOpen">Pulsa &lt;b&gt;Grabar&lt;/b&gt; en la página de inicio.</string>
+    <string name="app_faq_recordStart">Pulsa &lt;b&gt;Grabar&lt;/b&gt; debajo del video para empezar a grabar. Pulsa &lt;b&gt;Pausa&lt;/b&gt; para pausar.</string>
+    <string name="app_faq_recordReset">Para volver a empezar desde el principio, pulsa &lt;b&gt;Reiniciar a la posición inicial&lt;/b&gt; debajo del video y vuelve a pulsarlo para confirmar.</string>
+    <string name="app_faq_uploadOpen">Pulsa &lt;b&gt;Subir&lt;/b&gt; en la página de inicio.</string>
+    <string name="app_faq_uploadChoose">Pulsa &lt;b&gt;Elegir video&lt;/b&gt; y elige un video de la partida. Debería funcionar cualquier formato que tu teléfono pueda reproducir.</string>
+    <string name="app_faq_uploadStart">Pulsa &lt;b&gt;Reproducir&lt;/b&gt; debajo del video para empezar a detectar jugadas.</string>
+    <string name="app_faq_uploadSeek">Usa la barra de progreso para moverte por el video. &lt;b&gt;Reiniciar a la posición inicial&lt;/b&gt; reinicia la partida sin mover el video.</string>
+    <string name="app_faq_uploadEval">La barra junto al video muestra la evaluación de Stockfish de la posición. Está activada al abrir Subir y desactivada al abrir Grabar o Retransmitir, ya que los jugadores del tablero podrían verla. Cámbiala con &lt;b&gt;Evaluación del motor&lt;/b&gt; debajo del tablero. Nunca aparece al jugar en Lichess.</string>
+    <string name="app_faq_playOpen">Pulsa &lt;b&gt;Jugar&lt;/b&gt; en la página de inicio. Inicia sesión con Lichess si se te pide.</string>
+    <string name="app_faq_playStart">Pulsa &lt;b&gt;Empezar a detectar&lt;/b&gt; debajo del video.</string>
+    <string name="app_faq_broadcastOpen">Pulsa &lt;b&gt;Retransmitir&lt;/b&gt; en la página de inicio. Inicia sesión con Lichess si se te pide.</string>
+    <string name="app_faq_broadcastStart">Pulsa &lt;b&gt;Grabar&lt;/b&gt; debajo del video para empezar a retransmitir.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Compartir PGN&lt;/b&gt; envía la partida a otra aplicación.</string>
+    <string name="app_faq_exportIntro">Después de grabar o subir una partida, pulsa &lt;b&gt;Lichess&lt;/b&gt;, debajo de &lt;b&gt;Copiar PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Abrir en Lichess&lt;/b&gt; importa la partida a Lichess y la abre en tu navegador. No necesitas iniciar sesión.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Añadir a un estudio&lt;/b&gt; guarda la partida en uno de tus estudios de Lichess, con la fecha y la hora actuales como nombre. Primero inicia sesión con Lichess desde el mismo menú o la página de inicio. Si no aparece ningún estudio, crea uno en la web de Lichess.</string>
+    <string name="app_faq_offline">Sí. Grabar y Subir funcionan sin conexión. Jugar, retransmitir y enviar partidas a Lichess necesitan conexión, pero puedes seguir copiando el PGN.</string>
+</resources>

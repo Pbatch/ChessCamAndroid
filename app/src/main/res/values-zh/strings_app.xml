@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam 无法加载棋盘识别模型（%1$s）。</string>
+    <string name="app_retry">重试</string>
+    <string name="app_cameraPermission">ChessCam 需要使用相机才能看到棋盘。如果一直出现此提示，请在应用设置中允许使用相机。</string>
+    <string name="app_allowCamera">允许使用相机</string>
+    <string name="app_openSettings">打开设置</string>
+    <string name="app_switchCamera">切换相机</string>
+    <string name="app_findingBoard">正在寻找棋盘…</string>
+    <string name="app_sharePgn">分享 PGN</string>
+    <string name="app_noGames">没有进行中的对局</string>
+    <string name="app_illegalMove">Lichess 发来了 %1$s，但这步棋在此局面不合规则</string>
+    <string name="app_signedInAs">已登录为 %1$s</string>
+    <string name="app_engineFailed">无法在此手机上运行 Stockfish。</string>
+    <string name="app_faq_videos">有。YouTube 上的&lt;videos&gt;“How to use ChessCam”播放列表&lt;/videos&gt;为每种模式提供了一段短视频。视频展示的是网页版，因此部分按钮与这里不同。</string>
+    <string name="app_faq_cameraFound">ChessCam 会自动找到棋盘。找到后，视频中的棋盘周围会显示一个方框。</string>
+    <string name="app_faq_cameraSwitch">要在后置和前置相机之间切换，请在识别暂停时点击&lt;b&gt;切换相机&lt;/b&gt;。</string>
+    <string name="app_faq_recordOpen">在首页点击&lt;b&gt;录制&lt;/b&gt;。</string>
+    <string name="app_faq_recordStart">点击视频下方的&lt;b&gt;录制&lt;/b&gt;开始录制。点击&lt;b&gt;暂停&lt;/b&gt;可暂停。</string>
+    <string name="app_faq_recordReset">要从头重新开始，请点击视频下方的&lt;b&gt;重置到起始局面&lt;/b&gt;，然后再点击一次确认。</string>
+    <string name="app_faq_uploadOpen">在首页点击&lt;b&gt;上传&lt;/b&gt;。</string>
+    <string name="app_faq_uploadChoose">点击&lt;b&gt;选择视频&lt;/b&gt;并选择对局的视频。手机能播放的格式应该都可以使用。</string>
+    <string name="app_faq_uploadStart">点击视频下方的&lt;b&gt;播放&lt;/b&gt;开始识别着法。</string>
+    <string name="app_faq_uploadSeek">使用进度条在视频中跳转。&lt;b&gt;重置到起始局面&lt;/b&gt;会重置对局，但不会改变视频的位置。</string>
+    <string name="app_faq_uploadEval">视频旁边的条显示 Stockfish 对局面的评估。打开上传时它是开启的，打开录制或直播时它是关闭的，因为棋盘前的棋手可能会看到它。可通过棋盘下方的&lt;b&gt;引擎评估&lt;/b&gt;切换。在 Lichess 上对弈时它永远不会显示。</string>
+    <string name="app_faq_playOpen">在首页点击&lt;b&gt;对弈&lt;/b&gt;。如有提示，请使用 Lichess 登录。</string>
+    <string name="app_faq_playStart">点击视频下方的&lt;b&gt;开始识别&lt;/b&gt;。</string>
+    <string name="app_faq_broadcastOpen">在首页点击&lt;b&gt;直播&lt;/b&gt;。如有提示，请使用 Lichess 登录。</string>
+    <string name="app_faq_broadcastStart">点击视频下方的&lt;b&gt;录制&lt;/b&gt;开始直播。</string>
+    <string name="app_faq_saveShare">&lt;b&gt;分享 PGN&lt;/b&gt;可以把对局发送到其他应用。</string>
+    <string name="app_faq_exportIntro">录制或上传对局后，点击&lt;b&gt;复制 PGN&lt;/b&gt;下方的&lt;b&gt;Lichess&lt;/b&gt;：</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;在 Lichess 中打开&lt;/b&gt;会把对局导入 Lichess 并在浏览器中打开。无需登录。</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;添加到研究&lt;/b&gt;会把对局保存到你的某个 Lichess 研究中，并以当前日期和时间命名。请先从同一菜单或首页使用 Lichess 登录。如果没有列出任何研究，请在 Lichess 网站上创建一个。</string>
+    <string name="app_faq_offline">可以。录制和上传无需联网即可使用。对弈、直播和把对局发送到 Lichess 需要联网，但你仍然可以复制 PGN。</string>
+</resources>

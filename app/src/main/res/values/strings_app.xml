@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Strings the web app doesn't have, so not translated yet -->
-<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+<!-- Strings the web app doesn't have. Each language's strings_app.xml has its translations, which are edited by hand. -->
+<resources>
     <string name="app_name" translatable="false">ChessCam</string>
     <string name="app_modelFailed">ChessCam could not load its board-recognition model (%1$s).</string>
     <string name="app_retry">Try again</string>
@@ -13,4 +13,26 @@
     <string name="app_noGames">No games in progress</string>
     <string name="app_illegalMove">Lichess sent %1$s, which is illegal here</string>
     <string name="app_signedInAs">Signed in as %1$s</string>
+    <string name="app_engineFailed">Unable to run Stockfish on this phone.</string>
+    <!-- The FAQ's answers that differ from the web app's. ui/Faq.kt has what each <tag> does. -->
+    <string name="app_faq_videos">Yes. The &lt;videos&gt;\"How to use ChessCam\" playlist&lt;/videos&gt; on YouTube has a short video for each mode. The videos show the web app, so some buttons look different here.</string>
+    <string name="app_faq_cameraFound">ChessCam finds the board by itself. Once it has, a box is drawn around it on the video.</string>
+    <string name="app_faq_cameraSwitch">To change between the back and front cameras, tap &lt;b&gt;Switch camera&lt;/b&gt; while detection is paused.</string>
+    <string name="app_faq_recordOpen">Tap &lt;b&gt;Record&lt;/b&gt; on the home screen.</string>
+    <string name="app_faq_recordStart">Tap &lt;b&gt;Record&lt;/b&gt; under the video to start recording. Tap &lt;b&gt;Pause&lt;/b&gt; to pause.</string>
+    <string name="app_faq_recordReset">To start again from the beginning, tap &lt;b&gt;Reset to the start position&lt;/b&gt; under the video, then tap it again to confirm.</string>
+    <string name="app_faq_uploadOpen">Tap &lt;b&gt;Upload&lt;/b&gt; on the home screen.</string>
+    <string name="app_faq_uploadChoose">Tap &lt;b&gt;Choose Video&lt;/b&gt; and pick a video of the game. Any format that your phone can play should work.</string>
+    <string name="app_faq_uploadStart">Tap &lt;b&gt;Play&lt;/b&gt; under the video to start detecting moves.</string>
+    <string name="app_faq_uploadSeek">Use the seek bar to skip through the video. &lt;b&gt;Reset to the start position&lt;/b&gt; resets the game without moving the video.</string>
+    <string name="app_faq_uploadEval">The bar beside the video shows Stockfish\'s evaluation of the position. It\'s on when you open Upload, and off when you open Record or Broadcast, as the players at the board could see it. Switch it with &lt;b&gt;Engine evaluation&lt;/b&gt;, below the board. It never shows when playing on Lichess.</string>
+    <string name="app_faq_playOpen">Tap &lt;b&gt;Play&lt;/b&gt; on the home screen. Sign in with Lichess if you are asked to.</string>
+    <string name="app_faq_playStart">Tap &lt;b&gt;Start detecting&lt;/b&gt; under the video.</string>
+    <string name="app_faq_broadcastOpen">Tap &lt;b&gt;Broadcast&lt;/b&gt; on the home screen. Sign in with Lichess if you are asked to.</string>
+    <string name="app_faq_broadcastStart">Tap &lt;b&gt;Record&lt;/b&gt; under the video to start broadcasting.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Share PGN&lt;/b&gt; sends the game to another app instead.</string>
+    <string name="app_faq_exportIntro">After recording or uploading a game, tap &lt;b&gt;Lichess&lt;/b&gt;, below &lt;b&gt;Copy PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Open in Lichess&lt;/b&gt; imports the game to Lichess and opens it in your browser. You don\'t need to sign in.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Add to a study&lt;/b&gt; saves the game to one of your Lichess studies, named after the current date and time. Sign in with Lichess first, from the same menu or the home screen. If no studies are listed, create one on the Lichess website.</string>
+    <string name="app_faq_offline">Yes. Record and Upload work without a connection. Playing, broadcasting and sending games to Lichess need one, but you can still copy the PGN.</string>
 </resources>

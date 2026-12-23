@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam tidak dapat memuat model pengenal papannya (%1$s).</string>
+    <string name="app_retry">Coba lagi</string>
+    <string name="app_cameraPermission">ChessCam memerlukan kamera untuk melihat papan. Jika pesan ini terus muncul, izinkan kamera di setelan aplikasi.</string>
+    <string name="app_allowCamera">Izinkan kamera</string>
+    <string name="app_openSettings">Buka setelan</string>
+    <string name="app_switchCamera">Ganti kamera</string>
+    <string name="app_findingBoard">Mencari papan…</string>
+    <string name="app_sharePgn">Bagikan PGN</string>
+    <string name="app_noGames">Tidak ada permainan yang berlangsung</string>
+    <string name="app_illegalMove">Lichess mengirim %1$s, yang tidak sah di sini</string>
+    <string name="app_signedInAs">Masuk sebagai %1$s</string>
+    <string name="app_engineFailed">Tidak dapat menjalankan Stockfish di ponsel ini.</string>
+    <string name="app_faq_videos">Ya. &lt;videos&gt;Playlist \"How to use ChessCam\"&lt;/videos&gt; di YouTube berisi video singkat untuk setiap mode. Videonya menampilkan aplikasi web, jadi beberapa tombol terlihat berbeda di sini.</string>
+    <string name="app_faq_cameraFound">ChessCam menemukan papan dengan sendirinya. Setelah ditemukan, sebuah kotak digambar di sekelilingnya pada video.</string>
+    <string name="app_faq_cameraSwitch">Untuk beralih antara kamera belakang dan depan, ketuk &lt;b&gt;Ganti kamera&lt;/b&gt; saat deteksi dijeda.</string>
+    <string name="app_faq_recordOpen">Ketuk &lt;b&gt;Rekam&lt;/b&gt; di beranda.</string>
+    <string name="app_faq_recordStart">Ketuk &lt;b&gt;Rekam&lt;/b&gt; di bawah video untuk mulai merekam. Ketuk &lt;b&gt;Jeda&lt;/b&gt; untuk menjeda.</string>
+    <string name="app_faq_recordReset">Untuk memulai lagi dari awal, ketuk &lt;b&gt;Atur ulang ke posisi awal&lt;/b&gt; di bawah video, lalu ketuk lagi untuk mengonfirmasi.</string>
+    <string name="app_faq_uploadOpen">Ketuk &lt;b&gt;Unggah&lt;/b&gt; di beranda.</string>
+    <string name="app_faq_uploadChoose">Ketuk &lt;b&gt;Pilih video&lt;/b&gt; dan pilih video permainan. Format apa pun yang bisa diputar ponsel Anda seharusnya bisa dipakai.</string>
+    <string name="app_faq_uploadStart">Ketuk &lt;b&gt;Putar&lt;/b&gt; di bawah video untuk mulai mendeteksi langkah.</string>
+    <string name="app_faq_uploadSeek">Gunakan bilah geser untuk melompati video. &lt;b&gt;Atur ulang ke posisi awal&lt;/b&gt; mengatur ulang permainan tanpa memindahkan video.</string>
+    <string name="app_faq_uploadEval">Bilah di samping video menunjukkan evaluasi posisi dari Stockfish. Bilah ini aktif saat Anda membuka Unggah, dan nonaktif saat membuka Rekam atau Siaran, karena pemain di papan bisa melihatnya. Ubah lewat &lt;b&gt;Evaluasi mesin&lt;/b&gt; di bawah papan. Bilah ini tidak pernah muncul saat bermain di Lichess.</string>
+    <string name="app_faq_playOpen">Ketuk &lt;b&gt;Main&lt;/b&gt; di beranda. Masuk dengan Lichess jika diminta.</string>
+    <string name="app_faq_playStart">Ketuk &lt;b&gt;Mulai deteksi&lt;/b&gt; di bawah video.</string>
+    <string name="app_faq_broadcastOpen">Ketuk &lt;b&gt;Siaran&lt;/b&gt; di beranda. Masuk dengan Lichess jika diminta.</string>
+    <string name="app_faq_broadcastStart">Ketuk &lt;b&gt;Rekam&lt;/b&gt; di bawah video untuk mulai menyiarkan.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Bagikan PGN&lt;/b&gt; mengirim permainan ke aplikasi lain.</string>
+    <string name="app_faq_exportIntro">Setelah merekam atau mengunggah permainan, ketuk &lt;b&gt;Lichess&lt;/b&gt;, di bawah &lt;b&gt;Salin PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Buka di Lichess&lt;/b&gt; mengimpor permainan ke Lichess dan membukanya di browser Anda. Anda tidak perlu masuk.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Tambahkan ke studi&lt;/b&gt; menyimpan permainan ke salah satu studi Lichess Anda, dinamai dengan tanggal dan waktu saat ini. Masuk dengan Lichess dari menu yang sama atau beranda terlebih dulu. Jika tidak ada studi, buat satu di situs Lichess.</string>
+    <string name="app_faq_offline">Ya. Rekam dan Unggah bisa dipakai tanpa koneksi. Bermain, menyiarkan, dan mengirim permainan ke Lichess memerlukan koneksi, tetapi Anda tetap bisa menyalin PGN.</string>
+</resources>

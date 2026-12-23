@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">Το ChessCam δεν μπόρεσε να φορτώσει το μοντέλο αναγνώρισης σκακιέρας (%1$s).</string>
+    <string name="app_retry">Δοκίμασε ξανά</string>
+    <string name="app_cameraPermission">Το ChessCam χρειάζεται την κάμερα για να βλέπει τη σκακιέρα. Αν αυτό το μήνυμα εμφανίζεται συνεχώς, επίτρεψέ την στις ρυθμίσεις της εφαρμογής.</string>
+    <string name="app_allowCamera">Να επιτρέπεται η κάμερα</string>
+    <string name="app_openSettings">Άνοιγμα ρυθμίσεων</string>
+    <string name="app_switchCamera">Αλλαγή κάμερας</string>
+    <string name="app_findingBoard">Αναζήτηση σκακιέρας…</string>
+    <string name="app_sharePgn">Κοινοποίηση PGN</string>
+    <string name="app_noGames">Δεν υπάρχουν παρτίδες σε εξέλιξη</string>
+    <string name="app_illegalMove">Το Lichess έστειλε %1$s, που δεν είναι έγκυρη κίνηση εδώ</string>
+    <string name="app_signedInAs">Συνδεδεμένος λογαριασμός: %1$s</string>
+    <string name="app_engineFailed">Δεν είναι δυνατή η εκτέλεση του Stockfish σε αυτό το τηλέφωνο.</string>
+    <string name="app_faq_videos">Ναι. Η &lt;videos&gt;λίστα «How to use ChessCam»&lt;/videos&gt; στο YouTube έχει ένα σύντομο βίντεο για κάθε λειτουργία. Τα βίντεο δείχνουν την εφαρμογή ιστού, οπότε κάποια κουμπιά εδώ είναι διαφορετικά.</string>
+    <string name="app_faq_cameraFound">Το ChessCam βρίσκει τη σκακιέρα μόνο του. Μόλις τη βρει, εμφανίζεται ένα πλαίσιο γύρω της στο βίντεο.</string>
+    <string name="app_faq_cameraSwitch">Για εναλλαγή ανάμεσα στην πίσω και την μπροστινή κάμερα, πάτησε &lt;b&gt;Αλλαγή κάμερας&lt;/b&gt; όσο η ανίχνευση είναι σε παύση.</string>
+    <string name="app_faq_recordOpen">Πάτησε &lt;b&gt;Καταγραφή&lt;/b&gt; στην αρχική σελίδα.</string>
+    <string name="app_faq_recordStart">Πάτησε &lt;b&gt;Καταγραφή&lt;/b&gt; κάτω από το βίντεο για να ξεκινήσει η καταγραφή. Πάτησε &lt;b&gt;Παύση&lt;/b&gt; για παύση.</string>
+    <string name="app_faq_recordReset">Για να ξεκινήσεις από την αρχή, πάτησε &lt;b&gt;Επαναφορά στην αρχική θέση&lt;/b&gt; κάτω από το βίντεο και μετά πάτησέ το ξανά για επιβεβαίωση.</string>
+    <string name="app_faq_uploadOpen">Πάτησε &lt;b&gt;Μεταφόρτωση&lt;/b&gt; στην αρχική σελίδα.</string>
+    <string name="app_faq_uploadChoose">Πάτησε &lt;b&gt;Επιλογή βίντεο&lt;/b&gt; και διάλεξε ένα βίντεο της παρτίδας. Κάθε μορφή που μπορεί να αναπαράγει το τηλέφωνό σου θα πρέπει να λειτουργεί.</string>
+    <string name="app_faq_uploadStart">Πάτησε &lt;b&gt;Αναπαραγωγή&lt;/b&gt; κάτω από το βίντεο για να ξεκινήσει η ανίχνευση κινήσεων.</string>
+    <string name="app_faq_uploadSeek">Χρησιμοποίησε τη γραμμή μετάβασης για να μετακινηθείς στο βίντεο. Η &lt;b&gt;Επαναφορά στην αρχική θέση&lt;/b&gt; επαναφέρει την παρτίδα χωρίς να μετακινήσει το βίντεο.</string>
+    <string name="app_faq_uploadEval">Η μπάρα δίπλα στο βίντεο δείχνει την αξιολόγηση της θέσης από το Stockfish. Είναι ενεργή όταν ανοίγεις τη Μεταφόρτωση, και ανενεργή όταν ανοίγεις την Καταγραφή ή τη Μετάδοση, γιατί θα μπορούσαν να τη δουν οι παίκτες στη σκακιέρα. Άλλαξέ τη από την &lt;b&gt;Αξιολόγηση μηχανής&lt;/b&gt; κάτω από τη σκακιέρα. Δεν εμφανίζεται ποτέ όταν παίζεις στο Lichess.</string>
+    <string name="app_faq_playOpen">Πάτησε &lt;b&gt;Παιχνίδι&lt;/b&gt; στην αρχική σελίδα. Συνδέσου με Lichess αν σου ζητηθεί.</string>
+    <string name="app_faq_playStart">Πάτησε &lt;b&gt;Έναρξη ανίχνευσης&lt;/b&gt; κάτω από το βίντεο.</string>
+    <string name="app_faq_broadcastOpen">Πάτησε &lt;b&gt;Μετάδοση&lt;/b&gt; στην αρχική σελίδα. Συνδέσου με Lichess αν σου ζητηθεί.</string>
+    <string name="app_faq_broadcastStart">Πάτησε &lt;b&gt;Καταγραφή&lt;/b&gt; κάτω από το βίντεο για να ξεκινήσει η μετάδοση.</string>
+    <string name="app_faq_saveShare">Η &lt;b&gt;Κοινοποίηση PGN&lt;/b&gt; στέλνει την παρτίδα σε άλλη εφαρμογή.</string>
+    <string name="app_faq_exportIntro">Αφού καταγράψεις ή μεταφορτώσεις μια παρτίδα, πάτησε &lt;b&gt;Lichess&lt;/b&gt;, κάτω από την &lt;b&gt;Αντιγραφή PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">Το &lt;b&gt;Άνοιγμα στο Lichess&lt;/b&gt; εισάγει την παρτίδα στο Lichess και την ανοίγει στο πρόγραμμα περιήγησης. Δεν χρειάζεται σύνδεση.</string>
+    <string name="app_faq_exportStudy">Η &lt;b&gt;Προσθήκη σε μελέτη&lt;/b&gt; αποθηκεύει την παρτίδα σε μία από τις μελέτες σου στο Lichess, με όνομα την τρέχουσα ημερομηνία και ώρα. Συνδέσου πρώτα με Lichess από το ίδιο μενού ή την αρχική σελίδα. Αν δεν εμφανίζονται μελέτες, δημιούργησε μία στον ιστότοπο του Lichess.</string>
+    <string name="app_faq_offline">Ναι. Η Καταγραφή και η Μεταφόρτωση λειτουργούν χωρίς σύνδεση. Το παιχνίδι, η μετάδοση και η αποστολή παρτίδων στο Lichess χρειάζονται σύνδεση, αλλά μπορείς πάντα να αντιγράψεις το PGN.</string>
+</resources>

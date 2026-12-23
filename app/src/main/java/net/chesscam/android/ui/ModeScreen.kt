@@ -14,18 +14,21 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Slider
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -47,6 +50,7 @@ import androidx.compose.ui.platform.LocalClipboard
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
@@ -109,32 +113,35 @@ private fun Feed(vm: ModeViewModel, front: Boolean, modifier: Modifier = Modifie
     val video = vm.video
     val outline = MaterialTheme.colorScheme.primary
     Column(modifier.background(Color.Black)) {
-        Box(Modifier.weight(1f).fillMaxWidth()) {
-            if (video != null) {
-                VideoFeed(video, Modifier.fillMaxSize())
-            } else {
-                CameraFeed(vm.recorder, front, { vm.say(R.string.camera_startFailed) }, Modifier.fillMaxSize())
-            }
-            Canvas(Modifier.fillMaxSize()) {
-                crop?.let {
-                    val shown = cropInView(it, size, mirrored = front && video == null)
-                    drawRect(outline, shown.topLeft, shown.size, style = Stroke(2.dp.toPx()))
+        Row(Modifier.weight(1f).fillMaxWidth()) {
+            Box(Modifier.weight(1f).fillMaxHeight()) {
+                if (video != null) {
+                    VideoFeed(video, Modifier.fillMaxSize())
+                } else {
+                    CameraFeed(vm.recorder, front, { vm.say(R.string.camera_startFailed) }, Modifier.fillMaxSize())
+                }
+                Canvas(Modifier.fillMaxSize()) {
+                    crop?.let {
+                        val shown = cropInView(it, size, mirrored = front && video == null)
+                        drawRect(outline, shown.topLeft, shown.size, style = Stroke(2.dp.toPx()))
+                    }
+                }
+                if (vm.playing && crop == null) {
+                    Text(
+                        stringResource(R.string.app_findingBoard),
+                        Modifier.align(Alignment.TopCenter).padding(8.dp).background(Color(0xA0000000)).padding(8.dp),
+                        color = Color.White
+                    )
+                }
+                fps?.let {
+                    Text(
+                        stringResource(R.string.camera_fps, "%.1f".format(it)),
+                        Modifier.align(Alignment.TopEnd).padding(8.dp),
+                        color = Color.White
+                    )
                 }
             }
-            if (vm.playing && crop == null) {
-                Text(
-                    stringResource(R.string.app_findingBoard),
-                    Modifier.align(Alignment.TopCenter).padding(8.dp).background(Color(0xA0000000)).padding(8.dp),
-                    color = Color.White
-                )
-            }
-            fps?.let {
-                Text(
-                    stringResource(R.string.camera_fps, "%.1f".format(it)),
-                    Modifier.align(Alignment.TopEnd).padding(8.dp),
-                    color = Color.White
-                )
-            }
+            if (vm.engineOn) EvalBar(vm.analysis, Modifier.fillMaxHeight())
         }
         Controls(vm)
     }
@@ -233,8 +240,21 @@ private fun Sidebar(
             PositionButton(vm)
             ExportButtons(vm, user, onSignIn)
         }
+        if (vm.mode != Mode.PLAY) EngineSwitch(vm.engineOn, vm::switchEngine)
         vm.play?.let { GameButton(it, enabled = !vm.playing) }
         vm.broadcast?.let { BroadcastButtons(it, enabled = !vm.playing) }
+        FaqButton(Modifier.align(Alignment.CenterHorizontally))
+    }
+}
+
+@Composable
+private fun EngineSwitch(on: Boolean, onSwitch: (Boolean) -> Unit) {
+    Row(
+        Modifier.fillMaxWidth().toggleable(on, role = Role.Switch, onValueChange = onSwitch),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text(stringResource(R.string.account_engine), Modifier.weight(1f))
+        Switch(on, onCheckedChange = null)
     }
 }
 
