@@ -32,7 +32,12 @@ jobs:
           curl -sSfLO "https://github.com/pinterest/ktlint/releases/download/$KTLINT_VERSION/ktlint"
           echo "$KTLINT_SHA256  ktlint" | sha256sum -c
           chmod +x ktlint
-      - run: ./ktlint --reporter=github-workflow 'app/src/**/*.kt' '*.kts' 'app/*.kts'
+      # Rewrites each problem, path:line:column: message, as a command that marks the line in the pull request
+      - name: Check the formatting
+        shell: bash # Which sets pipefail, so ktlint's failure isn't lost in the pipe
+        run: |
+          ./ktlint --relative 'app/src/**/*.kt' '*.kts' 'app/*.kts' |
+            sed -E 's/^([^:]+):([0-9]+):([0-9]+): (.*)/::error file=\1,line=\2,col=\3::\4/'
 
   gradle:
     strategy:
