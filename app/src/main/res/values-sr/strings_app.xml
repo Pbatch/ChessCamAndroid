@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam није могао да учита свој модел за препознавање табле (%1$s).</string>
+    <string name="app_retry">Покушај поново</string>
+    <string name="app_cameraPermission">ChessCam-у је потребна камера да би видео таблу. Ако се ова порука стално појављује, дозволи камеру у подешавањима апликације.</string>
+    <string name="app_allowCamera">Дозволи камеру</string>
+    <string name="app_openSettings">Отвори подешавања</string>
+    <string name="app_switchCamera">Промени камеру</string>
+    <string name="app_findingBoard">Тражење табле…</string>
+    <string name="app_sharePgn">Подели PGN</string>
+    <string name="app_noGames">Нема партија у току</string>
+    <string name="app_illegalMove">Lichess је послао %1$s, што овде није дозвољен потез</string>
+    <string name="app_signedInAs">Пријављени налог: %1$s</string>
+    <string name="app_engineFailed">Stockfish не може да се покрене на овом телефону.</string>
+    <string name="app_faq_videos">Да. &lt;videos&gt;Плејлиста „How to use ChessCam“&lt;/videos&gt; на YouTube-у има кратак видео за сваки режим. Видеи приказују веб-апликацију, па нека дугмад овде изгледају другачије.</string>
+    <string name="app_faq_cameraFound">ChessCam сам проналази таблу. Кад је пронађе, на видеу се око ње исцрта оквир.</string>
+    <string name="app_faq_cameraSwitch">За пребацивање између задње и предње камере додирни &lt;b&gt;Промени камеру&lt;/b&gt; док је препознавање паузирано.</string>
+    <string name="app_faq_recordOpen">Додирни &lt;b&gt;Сними&lt;/b&gt; на почетној страници.</string>
+    <string name="app_faq_recordStart">Додирни &lt;b&gt;Сними&lt;/b&gt; испод видеа да почнеш снимање. Додирни &lt;b&gt;Пауза&lt;/b&gt; за паузу.</string>
+    <string name="app_faq_recordReset">За почетак испочетка додирни &lt;b&gt;Врати на почетну позицију&lt;/b&gt; испод видеа, па додирни још једном за потврду.</string>
+    <string name="app_faq_uploadOpen">Додирни &lt;b&gt;Отпреми&lt;/b&gt; на почетној страници.</string>
+    <string name="app_faq_uploadChoose">Додирни &lt;b&gt;Изабери видео&lt;/b&gt; и изабери видео партије. Требало би да ради сваки формат који твој телефон може да пусти.</string>
+    <string name="app_faq_uploadStart">Додирни &lt;b&gt;Пусти&lt;/b&gt; испод видеа да почне препознавање потеза.</string>
+    <string name="app_faq_uploadSeek">Користи траку за премотавање да се крећеш кроз видео. &lt;b&gt;Врати на почетну позицију&lt;/b&gt; враћа партију на почетак без померања видеа.</string>
+    <string name="app_faq_uploadEval">Трака поред видеа приказује Stockfish процену позиције. Укључена је кад отвориш Отпреми, а искључена кад отвориш Сними или Пренос, јер би је играчи за таблом могли видети. Укључи или искључи је преко &lt;b&gt;Процена мотора&lt;/b&gt; испод табле. Никад се не приказује током игре на Lichess.</string>
+    <string name="app_faq_playOpen">Додирни &lt;b&gt;Играј&lt;/b&gt; на почетној страници. Пријави се преко Lichess ако се то затражи.</string>
+    <string name="app_faq_playStart">Додирни &lt;b&gt;Почни препознавање&lt;/b&gt; испод видеа.</string>
+    <string name="app_faq_broadcastOpen">Додирни &lt;b&gt;Пренос&lt;/b&gt; на почетној страници. Пријави се преко Lichess ако се то затражи.</string>
+    <string name="app_faq_broadcastStart">Додирни &lt;b&gt;Сними&lt;/b&gt; испод видеа да почне пренос.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Подели PGN&lt;/b&gt; шаље партију у другу апликацију.</string>
+    <string name="app_faq_exportIntro">Кад снимиш или отпремиш партију, додирни &lt;b&gt;Lichess&lt;/b&gt;, испод &lt;b&gt;Копирај PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Отвори на Lichess&lt;/b&gt; увози партију на Lichess и отвара је у прегледачу. Не мораш да се пријавиш.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Додај у студију&lt;/b&gt; чува партију у једну од твојих Lichess студија, под називом тренутног датума и времена. Прво се пријави преко Lichess из истог менија или са почетне странице. Ако нема студија, направи једну на Lichess сајту.</string>
+    <string name="app_faq_offline">Да. Сними и Отпреми раде без везе. За игру, пренос и слање партија на Lichess потребна је веза, али PGN увек можеш да копираш.</string>
+</resources>

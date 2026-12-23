@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam не удалось загрузить модель распознавания доски (%1$s).</string>
+    <string name="app_retry">Повторить</string>
+    <string name="app_cameraPermission">ChessCam нужна камера, чтобы видеть доску. Если это сообщение появляется снова, разрешите доступ в настройках приложения.</string>
+    <string name="app_allowCamera">Разрешить камеру</string>
+    <string name="app_openSettings">Открыть настройки</string>
+    <string name="app_switchCamera">Сменить камеру</string>
+    <string name="app_findingBoard">Поиск доски…</string>
+    <string name="app_sharePgn">Поделиться PGN</string>
+    <string name="app_noGames">Нет текущих партий</string>
+    <string name="app_illegalMove">Lichess прислал ход %1$s, который здесь невозможен</string>
+    <string name="app_signedInAs">Вы вошли как %1$s</string>
+    <string name="app_engineFailed">Не удалось запустить Stockfish на этом телефоне.</string>
+    <string name="app_faq_videos">Да. В &lt;videos&gt;плейлисте «How to use ChessCam»&lt;/videos&gt; на YouTube есть короткое видео о каждом режиме. В них показано веб-приложение, поэтому некоторые кнопки здесь выглядят иначе.</string>
+    <string name="app_faq_cameraFound">ChessCam сам находит доску. После этого она обводится рамкой на видео.</string>
+    <string name="app_faq_cameraSwitch">Чтобы переключиться между задней и передней камерой, нажмите &lt;b&gt;Сменить камеру&lt;/b&gt;, пока распознавание на паузе.</string>
+    <string name="app_faq_recordOpen">Нажмите &lt;b&gt;Запись&lt;/b&gt; на главной странице.</string>
+    <string name="app_faq_recordStart">Нажмите &lt;b&gt;Запись&lt;/b&gt; под видео, чтобы начать запись. Нажмите &lt;b&gt;Пауза&lt;/b&gt;, чтобы поставить на паузу.</string>
+    <string name="app_faq_recordReset">Чтобы начать с самого начала, нажмите &lt;b&gt;Сбросить к начальной позиции&lt;/b&gt; под видео, а затем нажмите ещё раз для подтверждения.</string>
+    <string name="app_faq_uploadOpen">Нажмите &lt;b&gt;Загрузить&lt;/b&gt; на главной странице.</string>
+    <string name="app_faq_uploadChoose">Нажмите &lt;b&gt;Выбрать видео&lt;/b&gt; и выберите видео партии. Должен подойти любой формат, который воспроизводит ваш телефон.</string>
+    <string name="app_faq_uploadStart">Нажмите &lt;b&gt;Воспроизвести&lt;/b&gt; под видео, чтобы начать распознавание ходов.</string>
+    <string name="app_faq_uploadSeek">Перематывайте видео ползунком. Кнопка &lt;b&gt;Сбросить к начальной позиции&lt;/b&gt; сбрасывает партию, не перематывая видео.</string>
+    <string name="app_faq_uploadEval">Полоса рядом с видео показывает оценку позиции от Stockfish. Она включена при открытии режима «Загрузить» и выключена в режимах «Запись» и «Трансляция», так как игроки за доской могли бы её увидеть. Переключайте её через &lt;b&gt;Оценка движка&lt;/b&gt; под доской. При игре на Lichess она не показывается никогда.</string>
+    <string name="app_faq_playOpen">Нажмите &lt;b&gt;Игра&lt;/b&gt; на главной странице. Если попросят, войдите через Lichess.</string>
+    <string name="app_faq_playStart">Нажмите &lt;b&gt;Начать распознавание&lt;/b&gt; под видео.</string>
+    <string name="app_faq_broadcastOpen">Нажмите &lt;b&gt;Трансляция&lt;/b&gt; на главной странице. Если попросят, войдите через Lichess.</string>
+    <string name="app_faq_broadcastStart">Нажмите &lt;b&gt;Запись&lt;/b&gt; под видео, чтобы начать трансляцию.</string>
+    <string name="app_faq_saveShare">Кнопка &lt;b&gt;Поделиться PGN&lt;/b&gt; отправляет партию в другое приложение.</string>
+    <string name="app_faq_exportIntro">После записи или загрузки партии нажмите &lt;b&gt;Lichess&lt;/b&gt; под кнопкой &lt;b&gt;Копировать PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Открыть на Lichess&lt;/b&gt; импортирует партию на Lichess и открывает её в браузере. Входить не нужно.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Добавить в исследование&lt;/b&gt; сохраняет партию в одно из ваших исследований на Lichess с названием из текущих даты и времени. Сначала войдите через Lichess в том же меню или на главной странице. Если исследований нет в списке, создайте его на сайте Lichess.</string>
+    <string name="app_faq_offline">Да. Режимы «Запись» и «Загрузить» работают без подключения. Для игры, трансляции и отправки партий на Lichess оно нужно, но скопировать PGN можно всегда.</string>
+</resources>

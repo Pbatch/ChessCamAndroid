@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam nu a putut încărca modelul de recunoaștere a tablei (%1$s).</string>
+    <string name="app_retry">Încearcă din nou</string>
+    <string name="app_cameraPermission">ChessCam are nevoie de cameră ca să vadă tabla. Dacă mesajul tot apare, permite accesul din setările aplicației.</string>
+    <string name="app_allowCamera">Permite camera</string>
+    <string name="app_openSettings">Deschide setările</string>
+    <string name="app_switchCamera">Schimbă camera</string>
+    <string name="app_findingBoard">Se caută tabla…</string>
+    <string name="app_sharePgn">Distribuie PGN</string>
+    <string name="app_noGames">Nicio partidă în desfășurare</string>
+    <string name="app_illegalMove">Lichess a trimis %1$s, care este ilegală aici</string>
+    <string name="app_signedInAs">Conectat ca %1$s</string>
+    <string name="app_engineFailed">Stockfish nu poate rula pe acest telefon.</string>
+    <string name="app_faq_videos">Da. &lt;videos&gt;Playlistul „How to use ChessCam”&lt;/videos&gt; de pe YouTube are câte un videoclip scurt pentru fiecare mod. Videoclipurile arată aplicația web, așa că unele butoane arată diferit aici.</string>
+    <string name="app_faq_cameraFound">ChessCam găsește singur tabla. După ce o găsește, desenează un chenar în jurul ei pe videoclip.</string>
+    <string name="app_faq_cameraSwitch">Ca să comuți între camera din spate și cea din față, apasă &lt;b&gt;Schimbă camera&lt;/b&gt; cât timp detectarea este pe pauză.</string>
+    <string name="app_faq_recordOpen">Apasă &lt;b&gt;Înregistrează&lt;/b&gt; pe pagina principală.</string>
+    <string name="app_faq_recordStart">Apasă &lt;b&gt;Înregistrează&lt;/b&gt; sub videoclip ca să începi înregistrarea. Apasă &lt;b&gt;Pauză&lt;/b&gt; pentru pauză.</string>
+    <string name="app_faq_recordReset">Ca să o iei de la capăt, apasă &lt;b&gt;Resetează la poziția de start&lt;/b&gt; sub videoclip, apoi apasă din nou pentru confirmare.</string>
+    <string name="app_faq_uploadOpen">Apasă &lt;b&gt;Încarcă&lt;/b&gt; pe pagina principală.</string>
+    <string name="app_faq_uploadChoose">Apasă &lt;b&gt;Alege video&lt;/b&gt; și alege un video cu partida. Ar trebui să meargă orice format pe care îl poate reda telefonul tău.</string>
+    <string name="app_faq_uploadStart">Apasă &lt;b&gt;Redă&lt;/b&gt; sub videoclip ca să începi detectarea mutărilor.</string>
+    <string name="app_faq_uploadSeek">Folosește bara de derulare ca să sari prin videoclip. &lt;b&gt;Resetează la poziția de start&lt;/b&gt; resetează partida fără să mute videoclipul.</string>
+    <string name="app_faq_uploadEval">Bara de lângă videoclip arată evaluarea poziției de către Stockfish. Este pornită când deschizi Încarcă și oprită când deschizi Înregistrează sau Transmite, fiindcă jucătorii de la tablă ar putea-o vedea. Pornește sau oprește bara din &lt;b&gt;Evaluarea motorului&lt;/b&gt;, sub tablă. Nu apare niciodată când joci pe Lichess.</string>
+    <string name="app_faq_playOpen">Apasă &lt;b&gt;Joacă&lt;/b&gt; pe pagina principală. Conectează-te cu Lichess dacă ți se cere.</string>
+    <string name="app_faq_playStart">Apasă &lt;b&gt;Începe detectarea&lt;/b&gt; sub videoclip.</string>
+    <string name="app_faq_broadcastOpen">Apasă &lt;b&gt;Transmite&lt;/b&gt; pe pagina principală. Conectează-te cu Lichess dacă ți se cere.</string>
+    <string name="app_faq_broadcastStart">Apasă &lt;b&gt;Înregistrează&lt;/b&gt; sub videoclip ca să începi transmisia.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Distribuie PGN&lt;/b&gt; trimite partida către altă aplicație.</string>
+    <string name="app_faq_exportIntro">După ce înregistrezi sau încarci o partidă, apasă &lt;b&gt;Lichess&lt;/b&gt;, sub &lt;b&gt;Copiază PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Deschide pe Lichess&lt;/b&gt; importă partida pe Lichess și o deschide în browser. Nu trebuie să te conectezi.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Adaugă într-un studiu&lt;/b&gt; salvează partida într-unul dintre studiile tale de pe Lichess, cu numele datei și orei curente. Conectează-te mai întâi cu Lichess din același meniu sau de pe pagina principală. Dacă nu apare niciun studiu, creează unul pe site-ul Lichess.</string>
+    <string name="app_faq_offline">Da. Înregistrează și Încarcă funcționează fără conexiune. Jocul, transmisia și trimiterea partidelor pe Lichess au nevoie de conexiune, dar poți copia oricând PGN-ul.</string>
+</resources>

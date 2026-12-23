@@ -16,11 +16,17 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "app/src/main/res"
 SECTIONS = ["home", "common", "account", "position", "board", "video", "camera", "reset", "export", "study",
-            "boardNumber", "timeControl", "play", "broadcast", "lichess", "detection"]
+            "boardNumber", "timeControl", "play", "broadcast", "lichess", "detection", "faq"]
 # These talk about the browser or the page
 SKIPPED = {"common_modelFailed", "common_modelFailedReason", "common_language", "common_rotate", "video_formatHint",
            "camera_needsHttps", "camera_allowAccess", "camera_startKey", "detection_stopped", "export_signInWarning",
-           "export_signInAnyway"}
+           "export_signInAnyway",
+           # The FAQ's answers that differ here, which strings_app.xml has its own of
+           "faq_videos_answer", "faq_camera_step4", "faq_camera_step5", "faq_camera_halfZoom",
+           "faq_camera_halfZoomCaption", "faq_record_step1", "faq_record_step3", "faq_record_reset",
+           "faq_upload_step1", "faq_upload_step2", "faq_upload_step3", "faq_upload_seek", "faq_upload_eval",
+           "faq_play_step2", "faq_play_step5", "faq_broadcast_step2", "faq_broadcast_step6", "faq_export_intro",
+           "faq_export_open", "faq_export_study", "faq_export_signIn", "faq_offline_answer"}
 PLACEHOLDER = re.compile(r"\{\{\s*(\w+)\s*\}\}")
 KEY_HINT = re.compile(r"\s*[(（]k[)）]", re.IGNORECASE)
 # Android's resource folders keep some old language codes

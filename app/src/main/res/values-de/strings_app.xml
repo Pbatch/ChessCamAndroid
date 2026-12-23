@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam konnte sein Modell zur Bretterkennung nicht laden (%1$s).</string>
+    <string name="app_retry">Erneut versuchen</string>
+    <string name="app_cameraPermission">ChessCam braucht die Kamera, um das Brett zu sehen. Wenn diese Meldung immer wieder erscheint, erlaube den Zugriff in den App-Einstellungen.</string>
+    <string name="app_allowCamera">Kamera erlauben</string>
+    <string name="app_openSettings">Einstellungen öffnen</string>
+    <string name="app_switchCamera">Kamera wechseln</string>
+    <string name="app_findingBoard">Brett wird gesucht…</string>
+    <string name="app_sharePgn">PGN teilen</string>
+    <string name="app_noGames">Keine laufenden Partien</string>
+    <string name="app_illegalMove">Lichess hat %1$s gesendet, was hier nicht regelgerecht ist</string>
+    <string name="app_signedInAs">Angemeldet als %1$s</string>
+    <string name="app_engineFailed">Stockfish kann auf diesem Handy nicht ausgeführt werden.</string>
+    <string name="app_faq_videos">Ja. Die &lt;videos&gt;Playlist „How to use ChessCam“&lt;/videos&gt; auf YouTube hat ein kurzes Video zu jedem Modus. Die Videos zeigen die Web-App, daher sehen manche Knöpfe hier anders aus.</string>
+    <string name="app_faq_cameraFound">ChessCam findet das Brett von selbst. Sobald es gefunden ist, wird es im Video umrahmt.</string>
+    <string name="app_faq_cameraSwitch">Um zwischen der hinteren und der vorderen Kamera zu wechseln, tippe auf &lt;b&gt;Kamera wechseln&lt;/b&gt;, während die Erkennung pausiert ist.</string>
+    <string name="app_faq_recordOpen">Tippe auf der Startseite auf &lt;b&gt;Aufnehmen&lt;/b&gt;.</string>
+    <string name="app_faq_recordStart">Tippe unter dem Video auf &lt;b&gt;Aufnehmen&lt;/b&gt;, um die Aufnahme zu starten. Zum Pausieren tippe auf &lt;b&gt;Pause&lt;/b&gt;.</string>
+    <string name="app_faq_recordReset">Um ganz von vorne zu beginnen, tippe unter dem Video auf &lt;b&gt;Auf die Ausgangsstellung zurücksetzen&lt;/b&gt; und zum Bestätigen noch einmal.</string>
+    <string name="app_faq_uploadOpen">Tippe auf der Startseite auf &lt;b&gt;Hochladen&lt;/b&gt;.</string>
+    <string name="app_faq_uploadChoose">Tippe auf &lt;b&gt;Video wählen&lt;/b&gt; und wähle ein Video der Partie. Jedes Format, das dein Handy abspielen kann, sollte funktionieren.</string>
+    <string name="app_faq_uploadStart">Tippe unter dem Video auf &lt;b&gt;Abspielen&lt;/b&gt;, um die Zugerkennung zu starten.</string>
+    <string name="app_faq_uploadSeek">Mit der Zeitleiste kannst du im Video springen. &lt;b&gt;Auf die Ausgangsstellung zurücksetzen&lt;/b&gt; setzt die Partie zurück, ohne die Stelle im Video zu ändern.</string>
+    <string name="app_faq_uploadEval">Der Balken neben dem Video zeigt die Stockfish-Bewertung der Stellung. Er ist an, wenn du Hochladen öffnest, und aus, wenn du Aufnehmen oder Übertragen öffnest, da die Spieler am Brett ihn sehen könnten. Schalte ihn mit &lt;b&gt;Engine-Bewertung&lt;/b&gt; unter dem Brett um. Beim Spielen auf Lichess wird er nie angezeigt.</string>
+    <string name="app_faq_playOpen">Tippe auf der Startseite auf &lt;b&gt;Spielen&lt;/b&gt;. Melde dich mit Lichess an, wenn du dazu aufgefordert wirst.</string>
+    <string name="app_faq_playStart">Tippe unter dem Video auf &lt;b&gt;Erkennung starten&lt;/b&gt;.</string>
+    <string name="app_faq_broadcastOpen">Tippe auf der Startseite auf &lt;b&gt;Übertragen&lt;/b&gt;. Melde dich mit Lichess an, wenn du dazu aufgefordert wirst.</string>
+    <string name="app_faq_broadcastStart">Tippe unter dem Video auf &lt;b&gt;Aufnehmen&lt;/b&gt;, um die Übertragung zu starten.</string>
+    <string name="app_faq_saveShare">Mit &lt;b&gt;PGN teilen&lt;/b&gt; schickst du die Partie stattdessen an eine andere App.</string>
+    <string name="app_faq_exportIntro">Tippe nach dem Aufnehmen oder Hochladen einer Partie auf &lt;b&gt;Lichess&lt;/b&gt; unter &lt;b&gt;PGN kopieren&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;In Lichess öffnen&lt;/b&gt; importiert die Partie in Lichess und öffnet sie in deinem Browser. Du musst dich dafür nicht anmelden.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Zu einer Studie hinzufügen&lt;/b&gt; speichert die Partie in einer deiner Lichess-Studien, benannt nach dem aktuellen Datum und der Uhrzeit. Melde dich zuerst über dasselbe Menü oder auf der Startseite mit Lichess an. Wenn keine Studien aufgelistet sind, erstelle eine auf der Lichess-Website.</string>
+    <string name="app_faq_offline">Ja. Aufnehmen und Hochladen funktionieren ohne Verbindung. Spielen, Übertragen und das Senden von Partien an Lichess brauchen eine, aber das PGN kannst du trotzdem kopieren.</string>
+</resources>

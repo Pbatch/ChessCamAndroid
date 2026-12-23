@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam non è riuscita a caricare il modello di riconoscimento della scacchiera (%1$s).</string>
+    <string name="app_retry">Riprova</string>
+    <string name="app_cameraPermission">ChessCam ha bisogno della fotocamera per vedere la scacchiera. Se questo messaggio continua a comparire, consentila nelle impostazioni dell\'app.</string>
+    <string name="app_allowCamera">Consenti fotocamera</string>
+    <string name="app_openSettings">Apri impostazioni</string>
+    <string name="app_switchCamera">Cambia fotocamera</string>
+    <string name="app_findingBoard">Ricerca della scacchiera…</string>
+    <string name="app_sharePgn">Condividi PGN</string>
+    <string name="app_noGames">Nessuna partita in corso</string>
+    <string name="app_illegalMove">Lichess ha inviato %1$s, che qui è illegale</string>
+    <string name="app_signedInAs">Accesso effettuato come %1$s</string>
+    <string name="app_engineFailed">Impossibile eseguire Stockfish su questo telefono.</string>
+    <string name="app_faq_videos">Sì. La &lt;videos&gt;playlist \"How to use ChessCam\"&lt;/videos&gt; su YouTube ha un breve video per ogni modalità. I video mostrano l\'app web, quindi alcuni pulsanti qui sono diversi.</string>
+    <string name="app_faq_cameraFound">ChessCam trova la scacchiera da sola. Una volta trovata, viene disegnato un riquadro intorno ad essa nel video.</string>
+    <string name="app_faq_cameraSwitch">Per passare dalla fotocamera posteriore a quella anteriore, tocca &lt;b&gt;Cambia fotocamera&lt;/b&gt; mentre il rilevamento è in pausa.</string>
+    <string name="app_faq_recordOpen">Tocca &lt;b&gt;Registra&lt;/b&gt; nella pagina iniziale.</string>
+    <string name="app_faq_recordStart">Tocca &lt;b&gt;Registra&lt;/b&gt; sotto il video per iniziare a registrare. Tocca &lt;b&gt;Pausa&lt;/b&gt; per mettere in pausa.</string>
+    <string name="app_faq_recordReset">Per ricominciare da capo, tocca &lt;b&gt;Torna alla posizione iniziale&lt;/b&gt; sotto il video, poi toccalo di nuovo per confermare.</string>
+    <string name="app_faq_uploadOpen">Tocca &lt;b&gt;Carica&lt;/b&gt; nella pagina iniziale.</string>
+    <string name="app_faq_uploadChoose">Tocca &lt;b&gt;Scegli video&lt;/b&gt; e seleziona un video della partita. Dovrebbe funzionare qualsiasi formato che il tuo telefono può riprodurre.</string>
+    <string name="app_faq_uploadStart">Tocca &lt;b&gt;Riproduci&lt;/b&gt; sotto il video per iniziare a rilevare le mosse.</string>
+    <string name="app_faq_uploadSeek">Usa la barra di avanzamento per spostarti nel video. &lt;b&gt;Torna alla posizione iniziale&lt;/b&gt; reimposta la partita senza spostare il video.</string>
+    <string name="app_faq_uploadEval">La barra accanto al video mostra la valutazione della posizione di Stockfish. È attiva quando apri Carica, e spenta quando apri Registra o Trasmetti, perché i giocatori alla scacchiera potrebbero vederla. Cambiala con &lt;b&gt;Valutazione del motore&lt;/b&gt; sotto la scacchiera. Non compare mai quando giochi su Lichess.</string>
+    <string name="app_faq_playOpen">Tocca &lt;b&gt;Gioca&lt;/b&gt; nella pagina iniziale. Accedi con Lichess se ti viene chiesto.</string>
+    <string name="app_faq_playStart">Tocca &lt;b&gt;Avvia il rilevamento&lt;/b&gt; sotto il video.</string>
+    <string name="app_faq_broadcastOpen">Tocca &lt;b&gt;Trasmetti&lt;/b&gt; nella pagina iniziale. Accedi con Lichess se ti viene chiesto.</string>
+    <string name="app_faq_broadcastStart">Tocca &lt;b&gt;Registra&lt;/b&gt; sotto il video per iniziare a trasmettere.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Condividi PGN&lt;/b&gt; invia la partita a un\'altra app.</string>
+    <string name="app_faq_exportIntro">Dopo aver registrato o caricato una partita, tocca &lt;b&gt;Lichess&lt;/b&gt;, sotto &lt;b&gt;Copia PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Apri in Lichess&lt;/b&gt; importa la partita su Lichess e la apre nel browser. Non serve accedere.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Aggiungi a uno studio&lt;/b&gt; salva la partita in uno dei tuoi studi di Lichess, con il nome della data e dell\'ora attuali. Prima accedi con Lichess dallo stesso menu o dalla pagina iniziale. Se non compare nessuno studio, creane uno sul sito di Lichess.</string>
+    <string name="app_faq_offline">Sì. Registra e Carica funzionano senza connessione. Giocare, trasmettere e inviare partite a Lichess ne richiedono una, ma puoi comunque copiare il PGN.</string>
+</resources>

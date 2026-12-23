@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam이 보드 인식 모델을 불러오지 못했습니다(%1$s).</string>
+    <string name="app_retry">다시 시도</string>
+    <string name="app_cameraPermission">ChessCam이 보드를 보려면 카메라가 필요합니다. 이 메시지가 계속 나타나면 앱 설정에서 허용하세요.</string>
+    <string name="app_allowCamera">카메라 허용</string>
+    <string name="app_openSettings">설정 열기</string>
+    <string name="app_switchCamera">카메라 전환</string>
+    <string name="app_findingBoard">보드를 찾는 중…</string>
+    <string name="app_sharePgn">PGN 공유</string>
+    <string name="app_noGames">진행 중인 대국이 없습니다</string>
+    <string name="app_illegalMove">Lichess가 %1$s 수를 보냈지만 여기서는 규칙에 어긋납니다</string>
+    <string name="app_signedInAs">%1$s 계정으로 로그인됨</string>
+    <string name="app_engineFailed">이 휴대전화에서 Stockfish를 실행할 수 없습니다.</string>
+    <string name="app_faq_videos">네. YouTube의 &lt;videos&gt;\"How to use ChessCam\" 재생목록&lt;/videos&gt;에 모드별 짧은 동영상이 있습니다. 동영상은 웹 앱을 보여 주므로 일부 버튼은 여기와 다릅니다.</string>
+    <string name="app_faq_cameraFound">ChessCam이 보드를 자동으로 찾습니다. 찾으면 동영상에서 보드 둘레에 테두리가 표시됩니다.</string>
+    <string name="app_faq_cameraSwitch">후면 카메라와 전면 카메라를 전환하려면 인식이 일시정지된 상태에서 &lt;b&gt;카메라 전환&lt;/b&gt;을 누르세요.</string>
+    <string name="app_faq_recordOpen">홈 페이지에서 &lt;b&gt;기록&lt;/b&gt; 버튼을 누르세요.</string>
+    <string name="app_faq_recordStart">동영상 아래의 &lt;b&gt;기록&lt;/b&gt; 버튼을 눌러 기록을 시작하세요. 일시정지하려면 &lt;b&gt;일시정지&lt;/b&gt; 버튼을 누르세요.</string>
+    <string name="app_faq_recordReset">처음부터 다시 시작하려면 동영상 아래의 &lt;b&gt;시작 포지션으로 초기화&lt;/b&gt; 버튼을 누른 다음 한 번 더 눌러 확인하세요.</string>
+    <string name="app_faq_uploadOpen">홈 페이지에서 &lt;b&gt;업로드&lt;/b&gt; 버튼을 누르세요.</string>
+    <string name="app_faq_uploadChoose">&lt;b&gt;동영상 선택&lt;/b&gt;을 누르고 대국 동영상을 고르세요. 휴대전화에서 재생할 수 있는 형식이면 모두 작동할 것입니다.</string>
+    <string name="app_faq_uploadStart">동영상 아래의 &lt;b&gt;재생&lt;/b&gt; 버튼을 눌러 수 인식을 시작하세요.</string>
+    <string name="app_faq_uploadSeek">탐색 막대로 동영상을 건너뛰세요. &lt;b&gt;시작 포지션으로 초기화&lt;/b&gt; 버튼은 동영상 위치를 바꾸지 않고 대국을 초기화합니다.</string>
+    <string name="app_faq_uploadEval">동영상 옆의 막대는 Stockfish의 포지션 평가를 보여 줍니다. 업로드를 열면 켜져 있고, 기록이나 중계를 열면 보드 앞의 선수가 볼 수 있으므로 꺼져 있습니다. 보드 아래의 &lt;b&gt;엔진 평가&lt;/b&gt;로 전환하세요. Lichess에서 대국 중에는 절대 표시되지 않습니다.</string>
+    <string name="app_faq_playOpen">홈 페이지에서 &lt;b&gt;대국&lt;/b&gt; 버튼을 누르세요. 요청하면 Lichess로 로그인하세요.</string>
+    <string name="app_faq_playStart">동영상 아래의 &lt;b&gt;인식 시작&lt;/b&gt; 버튼을 누르세요.</string>
+    <string name="app_faq_broadcastOpen">홈 페이지에서 &lt;b&gt;중계&lt;/b&gt; 버튼을 누르세요. 요청하면 Lichess로 로그인하세요.</string>
+    <string name="app_faq_broadcastStart">동영상 아래의 &lt;b&gt;기록&lt;/b&gt; 버튼을 눌러 중계를 시작하세요.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;PGN 공유&lt;/b&gt; 버튼은 대국을 다른 앱으로 보냅니다.</string>
+    <string name="app_faq_exportIntro">대국을 기록하거나 업로드한 후 &lt;b&gt;PGN 복사&lt;/b&gt; 아래의 &lt;b&gt;Lichess&lt;/b&gt; 버튼을 누르세요:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Lichess에서 열기&lt;/b&gt;는 대국을 Lichess로 가져와 브라우저에서 엽니다. 로그인하지 않아도 됩니다.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;스터디에 추가&lt;/b&gt;는 대국을 Lichess 스터디 중 하나에 현재 날짜와 시간을 이름으로 저장합니다. 먼저 같은 메뉴나 홈 페이지에서 Lichess로 로그인하세요. 스터디가 없으면 Lichess 웹사이트에서 만드세요.</string>
+    <string name="app_faq_offline">네. 기록과 업로드는 연결 없이 작동합니다. 대국, 중계, Lichess로 대국 보내기에는 연결이 필요하지만 PGN은 언제든 복사할 수 있습니다.</string>
+</resources>

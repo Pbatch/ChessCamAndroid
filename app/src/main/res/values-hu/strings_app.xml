@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">A ChessCam nem tudta betölteni a táblafelismerő modelljét (%1$s).</string>
+    <string name="app_retry">Újra</string>
+    <string name="app_cameraPermission">A ChessCamnek szüksége van a kamerára, hogy lássa a táblát. Ha ez az üzenet újra és újra megjelenik, engedélyezd az alkalmazás beállításaiban.</string>
+    <string name="app_allowCamera">Kamera engedélyezése</string>
+    <string name="app_openSettings">Beállítások megnyitása</string>
+    <string name="app_switchCamera">Kameraváltás</string>
+    <string name="app_findingBoard">Tábla keresése…</string>
+    <string name="app_sharePgn">PGN megosztása</string>
+    <string name="app_noGames">Nincs folyamatban lévő játszma</string>
+    <string name="app_illegalMove">A Lichess ezt küldte: %1$s, ami itt szabálytalan</string>
+    <string name="app_signedInAs">Belépve mint %1$s</string>
+    <string name="app_engineFailed">A Stockfish nem futtatható ezen a telefonon.</string>
+    <string name="app_faq_videos">Igen. A YouTube-on a &lt;videos&gt;„How to use ChessCam” lejátszási listán&lt;/videos&gt; minden módhoz van egy rövid videó. A videók a webalkalmazást mutatják, ezért itt néhány gomb másképp néz ki.</string>
+    <string name="app_faq_cameraFound">A ChessCam magától megtalálja a táblát. Ha megvan, keretet rajzol köré a videón.</string>
+    <string name="app_faq_cameraSwitch">A hátsó és az előlapi kamera közötti váltáshoz koppints a &lt;b&gt;Kameraváltás&lt;/b&gt; gombra, amikor a felismerés szünetel.</string>
+    <string name="app_faq_recordOpen">Koppints a &lt;b&gt;Rögzítés&lt;/b&gt; gombra a kezdőlapon.</string>
+    <string name="app_faq_recordStart">A rögzítés indításához koppints a videó alatti &lt;b&gt;Rögzítés&lt;/b&gt; gombra. A szüneteltetéshez koppints a &lt;b&gt;Szünet&lt;/b&gt; gombra.</string>
+    <string name="app_faq_recordReset">Ha elölről szeretnéd kezdeni, koppints a videó alatti &lt;b&gt;Visszaállítás a kezdőállásra&lt;/b&gt; gombra, majd a megerősítéshez koppints rá újra.</string>
+    <string name="app_faq_uploadOpen">Koppints a &lt;b&gt;Feltöltés&lt;/b&gt; gombra a kezdőlapon.</string>
+    <string name="app_faq_uploadChoose">Koppints a &lt;b&gt;Videó kiválasztása&lt;/b&gt; gombra, és válaszd ki a játszma videóját. Minden olyan formátumnak működnie kell, amelyet a telefonod le tud játszani.</string>
+    <string name="app_faq_uploadStart">A lépések felismerésének indításához koppints a videó alatti &lt;b&gt;Lejátszás&lt;/b&gt; gombra.</string>
+    <string name="app_faq_uploadSeek">A videóban a csúszkával ugorhatsz. A &lt;b&gt;Visszaállítás a kezdőállásra&lt;/b&gt; gomb úgy állítja vissza a játszmát, hogy a videó helye nem változik.</string>
+    <string name="app_faq_uploadEval">A videó melletti sáv a Stockfish értékelését mutatja az állásról. A Feltöltés megnyitásakor be van kapcsolva, a Rögzítés vagy a Közvetítés megnyitásakor ki, mert a táblánál ülő játékosok láthatnák. A tábla alatti &lt;b&gt;Motorértékelés&lt;/b&gt; kapcsolóval kapcsolhatod. Lichessen játszva sosem jelenik meg.</string>
+    <string name="app_faq_playOpen">Koppints a &lt;b&gt;Játék&lt;/b&gt; gombra a kezdőlapon. Ha kéri, lépj be Lichess-szel.</string>
+    <string name="app_faq_playStart">Koppints a videó alatti &lt;b&gt;Felismerés indítása&lt;/b&gt; gombra.</string>
+    <string name="app_faq_broadcastOpen">Koppints a &lt;b&gt;Közvetítés&lt;/b&gt; gombra a kezdőlapon. Ha kéri, lépj be Lichess-szel.</string>
+    <string name="app_faq_broadcastStart">A közvetítés indításához koppints a videó alatti &lt;b&gt;Rögzítés&lt;/b&gt; gombra.</string>
+    <string name="app_faq_saveShare">A &lt;b&gt;PGN megosztása&lt;/b&gt; gombbal egy másik alkalmazásnak küldheted el a játszmát.</string>
+    <string name="app_faq_exportIntro">Egy játszma rögzítése vagy feltöltése után koppints a &lt;b&gt;Lichess&lt;/b&gt; gombra a &lt;b&gt;PGN másolása&lt;/b&gt; alatt:</string>
+    <string name="app_faq_exportOpen">A &lt;b&gt;Megnyitás a Lichessen&lt;/b&gt; importálja a játszmát a Lichessre, és megnyitja a böngésződben. Nem kell belépned.</string>
+    <string name="app_faq_exportStudy">A &lt;b&gt;Hozzáadás tanulmányhoz&lt;/b&gt; az egyik Lichess-tanulmányodba menti a játszmát, az aktuális dátummal és idővel elnevezve. Előbb lépj be Lichess-szel ugyanebből a menüből vagy a kezdőlapról. Ha nem jelenik meg tanulmány, hozz létre egyet a Lichess weboldalán.</string>
+    <string name="app_faq_offline">Igen. A Rögzítés és a Feltöltés kapcsolat nélkül is működik. A játékhoz, a közvetítéshez és a Lichessre küldéshez kapcsolat kell, de a PGN-t akkor is kimásolhatod.</string>
+</resources>

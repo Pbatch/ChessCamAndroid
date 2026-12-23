@@ -54,12 +54,16 @@ android {
         targetSdk = 36
         versionCode = 1
         versionName = "0.1.0"
-        // What chesscam-core is built for: phones, and the emulator
-        ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
         buildConfigField("String", "MODEL_FILE", "\"$modelFile\"")
     }
     buildTypes {
+        debug {
+            // Phones, and the emulator
+            ndk { abiFilters += listOf("arm64-v8a", "x86_64") }
+        }
         release {
+            // Only phones, as the emulator's libraries would add 5.5 MB
+            ndk { abiFilters += "arm64-v8a" }
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
@@ -79,6 +83,14 @@ android {
         // Each mode's screen is split into private parts, which would otherwise need a dozen callbacks each
         disable += "ComposeViewModelForwarding"
     }
+    packaging {
+        jniLibs {
+            // Stockfish is a program rather than a library, and can only be run once unpacked
+            useLegacyPackaging = true
+            // Already stripped
+            keepDebugSymbols += "**/libstockfish.so"
+        }
+    }
     androidResources { noCompress += "tflite" }
 }
 
@@ -86,6 +98,11 @@ androidComponents {
     onVariants { variant ->
         variant.sources.assets?.addGeneratedSourceDirectory(fetchModel, FetchModel::outputDir)
     }
+}
+
+// FaqTest reads the strings from here, so it has to run again when they change
+tasks.withType<Test>().configureEach {
+    inputs.dir("src/main/res").withPropertyName("res").withPathSensitivity(PathSensitivity.RELATIVE)
 }
 
 dependencies {

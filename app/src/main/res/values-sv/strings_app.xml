@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam kunde inte läsa in sin modell för brädigenkänning (%1$s).</string>
+    <string name="app_retry">Försök igen</string>
+    <string name="app_cameraPermission">ChessCam behöver kameran för att se brädet. Om det här meddelandet fortsätter att visas, tillåt kameran i appens inställningar.</string>
+    <string name="app_allowCamera">Tillåt kamera</string>
+    <string name="app_openSettings">Öppna inställningar</string>
+    <string name="app_switchCamera">Byt kamera</string>
+    <string name="app_findingBoard">Letar efter brädet…</string>
+    <string name="app_sharePgn">Dela PGN</string>
+    <string name="app_noGames">Inga pågående partier</string>
+    <string name="app_illegalMove">Lichess skickade %1$s, som är otillåtet här</string>
+    <string name="app_signedInAs">Inloggad som %1$s</string>
+    <string name="app_engineFailed">Det går inte att köra Stockfish på den här telefonen.</string>
+    <string name="app_faq_videos">Ja. &lt;videos&gt;Spellistan \"How to use ChessCam\"&lt;/videos&gt; på YouTube har en kort video för varje läge. Videorna visar webbappen, så vissa knappar ser annorlunda ut här.</string>
+    <string name="app_faq_cameraFound">ChessCam hittar brädet själv. När det har gjort det ritas en ram runt brädet i videon.</string>
+    <string name="app_faq_cameraSwitch">Tryck på &lt;b&gt;Byt kamera&lt;/b&gt; medan avläsningen är pausad för att växla mellan den bakre och den främre kameran.</string>
+    <string name="app_faq_recordOpen">Tryck på &lt;b&gt;Spela in&lt;/b&gt; på startsidan.</string>
+    <string name="app_faq_recordStart">Tryck på &lt;b&gt;Spela in&lt;/b&gt; under videon för att börja spela in. Tryck på &lt;b&gt;Pausa&lt;/b&gt; för att pausa.</string>
+    <string name="app_faq_recordReset">För att börja om från början trycker du på &lt;b&gt;Återställ till utgångsställningen&lt;/b&gt; under videon och sedan en gång till för att bekräfta.</string>
+    <string name="app_faq_uploadOpen">Tryck på &lt;b&gt;Ladda upp&lt;/b&gt; på startsidan.</string>
+    <string name="app_faq_uploadChoose">Tryck på &lt;b&gt;Välj video&lt;/b&gt; och välj en video av partiet. Alla format som din telefon kan spela upp bör fungera.</string>
+    <string name="app_faq_uploadStart">Tryck på &lt;b&gt;Spela upp&lt;/b&gt; under videon för att börja läsa av drag.</string>
+    <string name="app_faq_uploadSeek">Använd spolningsfältet för att hoppa i videon. &lt;b&gt;Återställ till utgångsställningen&lt;/b&gt; återställer partiet utan att flytta videon.</string>
+    <string name="app_faq_uploadEval">Stapeln bredvid videon visar Stockfish värdering av ställningen. Den är på när du öppnar Ladda upp, och av när du öppnar Spela in eller Sänd, eftersom spelarna vid brädet skulle kunna se den. Slå av eller på den med &lt;b&gt;Motorvärdering&lt;/b&gt; under brädet. Den visas aldrig när du spelar på Lichess.</string>
+    <string name="app_faq_playOpen">Tryck på &lt;b&gt;Spela&lt;/b&gt; på startsidan. Logga in med Lichess om du blir ombedd.</string>
+    <string name="app_faq_playStart">Tryck på &lt;b&gt;Börja läsa av&lt;/b&gt; under videon.</string>
+    <string name="app_faq_broadcastOpen">Tryck på &lt;b&gt;Sänd&lt;/b&gt; på startsidan. Logga in med Lichess om du blir ombedd.</string>
+    <string name="app_faq_broadcastStart">Tryck på &lt;b&gt;Spela in&lt;/b&gt; under videon för att börja sända.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Dela PGN&lt;/b&gt; skickar partiet till en annan app.</string>
+    <string name="app_faq_exportIntro">När du har spelat in eller laddat upp ett parti trycker du på &lt;b&gt;Lichess&lt;/b&gt;, under &lt;b&gt;Kopiera PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Öppna på Lichess&lt;/b&gt; importerar partiet till Lichess och öppnar det i din webbläsare. Du behöver inte logga in.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Lägg till i studie&lt;/b&gt; sparar partiet i en av dina Lichess-studier, döpt efter aktuellt datum och tid. Logga in med Lichess först, från samma meny eller startsidan. Om inga studier visas, skapa en på Lichess webbplats.</string>
+    <string name="app_faq_offline">Ja. Spela in och Ladda upp fungerar utan anslutning. Att spela, sända och skicka partier till Lichess kräver anslutning, men du kan fortfarande kopiera PGN.</string>
+</resources>

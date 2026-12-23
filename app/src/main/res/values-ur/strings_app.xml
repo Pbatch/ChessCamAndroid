@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam بساط پہچاننے والا ماڈل لوڈ نہیں کر سکا (%1$s)۔</string>
+    <string name="app_retry">دوبارہ کوشش کریں</string>
+    <string name="app_cameraPermission">بساط دیکھنے کے لیے ChessCam کو کیمرا چاہیے۔ اگر یہ پیغام بار بار آئے تو ایپ کی سیٹنگز میں اس کی اجازت دیں۔</string>
+    <string name="app_allowCamera">کیمرے کی اجازت دیں</string>
+    <string name="app_openSettings">سیٹنگز کھولیں</string>
+    <string name="app_switchCamera">کیمرا بدلیں</string>
+    <string name="app_findingBoard">بساط تلاش کی جا رہی ہے…</string>
+    <string name="app_sharePgn">PGN شیئر کریں</string>
+    <string name="app_noGames">کوئی بازی جاری نہیں</string>
+    <string name="app_illegalMove">Lichess نے %1$s بھیجی، جو یہاں غیر قانونی چال ہے</string>
+    <string name="app_signedInAs">%1$s کے طور پر سائن ان ہیں</string>
+    <string name="app_engineFailed">اس فون پر Stockfish نہیں چل سکا۔</string>
+    <string name="app_faq_videos">جی ہاں۔ YouTube پر &lt;videos&gt;\"How to use ChessCam\" پلے لسٹ&lt;/videos&gt; میں ہر موڈ کے لیے ایک مختصر ویڈیو ہے۔ ویڈیوز میں ویب ایپ دکھائی گئی ہے، اس لیے یہاں کچھ بٹن مختلف نظر آتے ہیں۔</string>
+    <string name="app_faq_cameraFound">ChessCam بساط خود ڈھونڈ لیتا ہے۔ ملنے کے بعد ویڈیو میں اس کے گرد ایک خانہ بن جاتا ہے۔</string>
+    <string name="app_faq_cameraSwitch">پچھلے اور سامنے والے کیمرے کے درمیان بدلنے کے لیے، پہچان رکی ہونے پر &lt;b&gt;کیمرا بدلیں&lt;/b&gt; دبائیں۔</string>
+    <string name="app_faq_recordOpen">ہوم صفحے پر &lt;b&gt;ریکارڈ&lt;/b&gt; دبائیں۔</string>
+    <string name="app_faq_recordStart">ریکارڈنگ شروع کرنے کے لیے ویڈیو کے نیچے &lt;b&gt;ریکارڈ&lt;/b&gt; دبائیں۔ روکنے کے لیے &lt;b&gt;روکیں&lt;/b&gt; دبائیں۔</string>
+    <string name="app_faq_recordReset">بالکل شروع سے دوبارہ آغاز کرنے کے لیے ویڈیو کے نیچے &lt;b&gt;ابتدائی پوزیشن پر ری سیٹ کریں&lt;/b&gt; دبائیں، پھر تصدیق کے لیے دوبارہ دبائیں۔</string>
+    <string name="app_faq_uploadOpen">ہوم صفحے پر &lt;b&gt;اپ لوڈ&lt;/b&gt; دبائیں۔</string>
+    <string name="app_faq_uploadChoose">&lt;b&gt;ویڈیو منتخب کریں&lt;/b&gt; دبائیں اور بازی کی ویڈیو چنیں۔ آپ کا فون جو بھی فارمیٹ چلا سکتا ہے، وہ کام کرنا چاہیے۔</string>
+    <string name="app_faq_uploadStart">چالیں پہچاننا شروع کرنے کے لیے ویڈیو کے نیچے &lt;b&gt;چلائیں&lt;/b&gt; دبائیں۔</string>
+    <string name="app_faq_uploadSeek">ویڈیو میں آگے پیچھے جانے کے لیے سیک بار استعمال کریں۔ &lt;b&gt;ابتدائی پوزیشن پر ری سیٹ کریں&lt;/b&gt; ویڈیو کی جگہ بدلے بغیر بازی کو ری سیٹ کرتا ہے۔</string>
+    <string name="app_faq_uploadEval">ویڈیو کے ساتھ والی پٹی پوزیشن کی Stockfish جانچ دکھاتی ہے۔ اپ لوڈ کھولنے پر یہ آن ہوتی ہے، اور ریکارڈ یا نشر کھولنے پر آف، کیونکہ بساط پر بیٹھے کھلاڑی اسے دیکھ سکتے ہیں۔ اسے بساط کے نیچے &lt;b&gt;انجن کی جانچ&lt;/b&gt; سے بدلیں۔ Lichess پر کھیلتے وقت یہ کبھی نہیں دکھتی۔</string>
+    <string name="app_faq_playOpen">ہوم صفحے پر &lt;b&gt;کھیلیں&lt;/b&gt; دبائیں۔ کہا جائے تو Lichess سے سائن ان کریں۔</string>
+    <string name="app_faq_playStart">ویڈیو کے نیچے &lt;b&gt;پہچان شروع کریں&lt;/b&gt; دبائیں۔</string>
+    <string name="app_faq_broadcastOpen">ہوم صفحے پر &lt;b&gt;نشر&lt;/b&gt; دبائیں۔ کہا جائے تو Lichess سے سائن ان کریں۔</string>
+    <string name="app_faq_broadcastStart">نشر شروع کرنے کے لیے ویڈیو کے نیچے &lt;b&gt;ریکارڈ&lt;/b&gt; دبائیں۔</string>
+    <string name="app_faq_saveShare">&lt;b&gt;PGN شیئر کریں&lt;/b&gt; بازی کو کسی دوسری ایپ میں بھیجتا ہے۔</string>
+    <string name="app_faq_exportIntro">بازی ریکارڈ یا اپ لوڈ کرنے کے بعد، &lt;b&gt;PGN کاپی کریں&lt;/b&gt; کے نیچے &lt;b&gt;Lichess&lt;/b&gt; دبائیں:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Lichess میں کھولیں&lt;/b&gt; بازی کو Lichess میں درآمد کر کے آپ کے براؤزر میں کھولتا ہے۔ سائن ان کی ضرورت نہیں۔</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;اسٹڈی میں شامل کریں&lt;/b&gt; بازی کو آپ کی کسی Lichess اسٹڈی میں موجودہ تاریخ اور وقت کے نام سے محفوظ کرتا ہے۔ پہلے اسی مینو یا ہوم صفحے سے Lichess میں سائن ان کریں۔ اگر کوئی اسٹڈی نہ دکھے تو Lichess ویب سائٹ پر ایک بنائیں۔</string>
+    <string name="app_faq_offline">جی ہاں۔ ریکارڈ اور اپ لوڈ کنکشن کے بغیر کام کرتے ہیں۔ کھیلنے، نشر کرنے اور بازیاں Lichess پر بھیجنے کے لیے کنکشن چاہیے، لیکن آپ پھر بھی PGN کاپی کر سکتے ہیں۔</string>
+</resources>

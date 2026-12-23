@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam n\'a pas pu charger son modèle de reconnaissance de l\'échiquier (%1$s).</string>
+    <string name="app_retry">Réessayer</string>
+    <string name="app_cameraPermission">ChessCam a besoin de la caméra pour voir l\'échiquier. Si ce message revient sans cesse, autorisez-la dans les paramètres de l\'application.</string>
+    <string name="app_allowCamera">Autoriser la caméra</string>
+    <string name="app_openSettings">Ouvrir les paramètres</string>
+    <string name="app_switchCamera">Changer de caméra</string>
+    <string name="app_findingBoard">Recherche de l\'échiquier…</string>
+    <string name="app_sharePgn">Partager le PGN</string>
+    <string name="app_noGames">Aucune partie en cours</string>
+    <string name="app_illegalMove">Lichess a envoyé %1$s, qui est illégal ici</string>
+    <string name="app_signedInAs">Connecté en tant que %1$s</string>
+    <string name="app_engineFailed">Impossible de lancer Stockfish sur ce téléphone.</string>
+    <string name="app_faq_videos">Oui. La &lt;videos&gt;playlist « How to use ChessCam »&lt;/videos&gt; sur YouTube contient une courte vidéo pour chaque mode. Les vidéos montrent l\'application web, donc certains boutons sont différents ici.</string>
+    <string name="app_faq_cameraFound">ChessCam trouve l\'échiquier tout seul. Une fois trouvé, il est encadré sur la vidéo.</string>
+    <string name="app_faq_cameraSwitch">Pour passer de la caméra arrière à la caméra avant, appuyez sur &lt;b&gt;Changer de caméra&lt;/b&gt; pendant que la détection est en pause.</string>
+    <string name="app_faq_recordOpen">Appuyez sur &lt;b&gt;Enregistrer&lt;/b&gt; sur la page d\'accueil.</string>
+    <string name="app_faq_recordStart">Appuyez sur &lt;b&gt;Enregistrer&lt;/b&gt; sous la vidéo pour lancer l\'enregistrement. Appuyez sur &lt;b&gt;Pause&lt;/b&gt; pour mettre en pause.</string>
+    <string name="app_faq_recordReset">Pour recommencer depuis le début, appuyez sur &lt;b&gt;Revenir à la position de départ&lt;/b&gt; sous la vidéo, puis appuyez de nouveau pour confirmer.</string>
+    <string name="app_faq_uploadOpen">Appuyez sur &lt;b&gt;Importer&lt;/b&gt; sur la page d\'accueil.</string>
+    <string name="app_faq_uploadChoose">Appuyez sur &lt;b&gt;Choisir une vidéo&lt;/b&gt; et sélectionnez une vidéo de la partie. Tous les formats que votre téléphone peut lire devraient fonctionner.</string>
+    <string name="app_faq_uploadStart">Appuyez sur &lt;b&gt;Lecture&lt;/b&gt; sous la vidéo pour lancer la détection des coups.</string>
+    <string name="app_faq_uploadSeek">Utilisez la barre de progression pour vous déplacer dans la vidéo. &lt;b&gt;Revenir à la position de départ&lt;/b&gt; réinitialise la partie sans déplacer la vidéo.</string>
+    <string name="app_faq_uploadEval">La barre à côté de la vidéo affiche l\'évaluation de la position par Stockfish. Elle est activée quand vous ouvrez Importer, et désactivée quand vous ouvrez Enregistrer ou Diffuser, car les joueurs devant l\'échiquier pourraient la voir. Changez-la avec &lt;b&gt;Évaluation du moteur&lt;/b&gt; sous l\'échiquier. Elle ne s\'affiche jamais quand vous jouez sur Lichess.</string>
+    <string name="app_faq_playOpen">Appuyez sur &lt;b&gt;Jouer&lt;/b&gt; sur la page d\'accueil. Connectez-vous avec Lichess si on vous le demande.</string>
+    <string name="app_faq_playStart">Appuyez sur &lt;b&gt;Lancer la détection&lt;/b&gt; sous la vidéo.</string>
+    <string name="app_faq_broadcastOpen">Appuyez sur &lt;b&gt;Diffuser&lt;/b&gt; sur la page d\'accueil. Connectez-vous avec Lichess si on vous le demande.</string>
+    <string name="app_faq_broadcastStart">Appuyez sur &lt;b&gt;Enregistrer&lt;/b&gt; sous la vidéo pour lancer la diffusion.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Partager le PGN&lt;/b&gt; envoie la partie vers une autre application.</string>
+    <string name="app_faq_exportIntro">Après avoir enregistré ou importé une partie, appuyez sur &lt;b&gt;Lichess&lt;/b&gt;, sous &lt;b&gt;Copier le PGN&lt;/b&gt; :</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Ouvrir dans Lichess&lt;/b&gt; importe la partie sur Lichess et l\'ouvre dans votre navigateur. Pas besoin de vous connecter.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Ajouter à une étude&lt;/b&gt; enregistre la partie dans l\'une de vos études Lichess, sous le nom de la date et de l\'heure actuelles. Connectez-vous d\'abord avec Lichess depuis le même menu ou la page d\'accueil. Si aucune étude n\'apparaît, créez-en une sur le site de Lichess.</string>
+    <string name="app_faq_offline">Oui. Enregistrer et Importer fonctionnent sans connexion. Jouer, diffuser et envoyer des parties sur Lichess en nécessitent une, mais vous pouvez toujours copier le PGN.</string>
+</resources>

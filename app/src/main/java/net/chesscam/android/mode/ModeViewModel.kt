@@ -11,15 +11,20 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import java.io.IOException
 import java.time.LocalDateTime
 import java.time.format.DateTimeFormatter
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 import net.chesscam.android.ChessCamApplication
 import net.chesscam.android.R
+import net.chesscam.android.engine.Analysis
+import net.chesscam.android.engine.stockfish
 import net.chesscam.android.lichess.Study
 import net.chesscam.android.lichess.User
 import net.chesscam.android.lichess.describeLichessError
@@ -34,7 +39,7 @@ import net.chesscam.core.SessionOptions
 import net.chesscam.core.startFen
 
 /** Where an error that stays up came from, so only that source clears it */
-enum class ErrorSource { STREAM, MOVE, BROADCAST }
+enum class ErrorSource { STREAM, MOVE, BROADCAST, ENGINE }
 
 /** The errors showing. Main thread only. */
 class Errors {
@@ -94,6 +99,15 @@ class ModeViewModel(private val app: ChessCamApplication, val mode: Mode, model:
     var videoLoaded by mutableStateOf(false)
         private set
 
+    /** Whether Stockfish's eval bar shows */
+    var engineOn by mutableStateOf(false)
+        private set
+
+    /** Stockfish's latest, kept while it starts on the next position */
+    var analysis by mutableStateOf<Analysis?>(null)
+        private set
+    private var engine: Job? = null
+
     /** Why reading can't start: the moves would have nowhere to go, or come from nowhere */
     val blocked: Int?
         get() = when {
@@ -110,6 +124,8 @@ class ModeViewModel(private val app: ChessCamApplication, val mode: Mode, model:
         }
 
     init {
+        // Off for the camera modes until asked for, as the players at the board could see it
+        if (mode == Mode.UPLOAD) switchEngine(true)
         viewModelScope.launch {
             recorder.errors.collect { error ->
                 if (error != null) {
@@ -125,6 +141,27 @@ class ModeViewModel(private val app: ChessCamApplication, val mode: Mode, model:
 
     fun say(@StringRes line: Int, vararg details: String) {
         status = listOf(app.getString(line), *details)
+    }
+
+    fun switchEngine(on: Boolean) {
+        // It would help in a live Lichess game
+        if (on == engineOn || mode == Mode.PLAY) return
+        engineOn = on
+        engine?.cancel()
+        analysis = null
+        if (!on) return
+        errors.clear(ErrorSource.ENGINE)
+        engine = viewModelScope.launch {
+            try {
+                val fens = recorder.game.map { it.fen }.distinctUntilChanged()
+                stockfish("${app.applicationInfo.nativeLibraryDir}/libstockfish.so", fens).collect { analysis = it }
+            } catch (e: IOException) {
+                Log.e(TAG, "Stockfish failed", e)
+                engineOn = false
+                analysis = null
+                errors.show(ErrorSource.ENGINE, app.getString(R.string.app_engineFailed))
+            }
+        }
     }
 
     fun togglePlaying() = if (playing) pause() else start()

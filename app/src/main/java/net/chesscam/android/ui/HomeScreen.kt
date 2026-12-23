@@ -54,5 +54,6 @@ fun HomeScreen(
             Text(stringResource(R.string.app_signedInAs, user.username))
             TextButton(onSignOut) { Text(stringResource(R.string.account_signOut)) }
         }
+        FaqButton()
     }
 }

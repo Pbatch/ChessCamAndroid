@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam nie może wczytać modelu rozpoznawania szachownicy (%1$s).</string>
+    <string name="app_retry">Spróbuj ponownie</string>
+    <string name="app_cameraPermission">ChessCam potrzebuje aparatu, aby widzieć szachownicę. Jeśli ten komunikat wciąż się pojawia, zezwól na dostęp w ustawieniach aplikacji.</string>
+    <string name="app_allowCamera">Zezwól na aparat</string>
+    <string name="app_openSettings">Otwórz ustawienia</string>
+    <string name="app_switchCamera">Przełącz aparat</string>
+    <string name="app_findingBoard">Szukanie szachownicy…</string>
+    <string name="app_sharePgn">Udostępnij PGN</string>
+    <string name="app_noGames">Brak trwających partii</string>
+    <string name="app_illegalMove">Lichess przesłał ruch %1$s, który jest tu niedozwolony</string>
+    <string name="app_signedInAs">Zalogowano jako %1$s</string>
+    <string name="app_engineFailed">Nie można uruchomić Stockfisha na tym telefonie.</string>
+    <string name="app_faq_videos">Tak. &lt;videos&gt;Playlista „How to use ChessCam”&lt;/videos&gt; na YouTube zawiera krótki film o każdym trybie. Filmy pokazują aplikację internetową, więc niektóre przyciski wyglądają tu inaczej.</string>
+    <string name="app_faq_cameraFound">ChessCam sam znajduje szachownicę. Gdy ją znajdzie, na wideo pojawia się wokół niej ramka.</string>
+    <string name="app_faq_cameraSwitch">Aby przełączyć między tylnym a przednim aparatem, dotknij &lt;b&gt;Przełącz aparat&lt;/b&gt;, gdy rozpoznawanie jest wstrzymane.</string>
+    <string name="app_faq_recordOpen">Dotknij &lt;b&gt;Nagrywaj&lt;/b&gt; na stronie głównej.</string>
+    <string name="app_faq_recordStart">Dotknij &lt;b&gt;Nagrywaj&lt;/b&gt; pod wideo, aby zacząć nagrywanie. Dotknij &lt;b&gt;Wstrzymaj&lt;/b&gt;, aby wstrzymać.</string>
+    <string name="app_faq_recordReset">Aby zacząć od początku, dotknij &lt;b&gt;Wróć do pozycji początkowej&lt;/b&gt; pod wideo, a potem dotknij ponownie, aby potwierdzić.</string>
+    <string name="app_faq_uploadOpen">Dotknij &lt;b&gt;Prześlij&lt;/b&gt; na stronie głównej.</string>
+    <string name="app_faq_uploadChoose">Dotknij &lt;b&gt;Wybierz wideo&lt;/b&gt; i wybierz nagranie partii. Powinien działać każdy format, który odtwarza twój telefon.</string>
+    <string name="app_faq_uploadStart">Dotknij &lt;b&gt;Odtwórz&lt;/b&gt; pod wideo, aby zacząć rozpoznawanie ruchów.</string>
+    <string name="app_faq_uploadSeek">Użyj paska przewijania, aby przeskakiwać w wideo. &lt;b&gt;Wróć do pozycji początkowej&lt;/b&gt; resetuje partię bez przewijania wideo.</string>
+    <string name="app_faq_uploadEval">Pasek obok wideo pokazuje ocenę pozycji przez Stockfisha. Jest włączony po otwarciu trybu Prześlij i wyłączony po otwarciu trybów Nagrywaj i Transmituj, bo gracze przy szachownicy mogliby go widzieć. Przełączysz go opcją &lt;b&gt;Ocena silnika&lt;/b&gt; pod szachownicą. Nigdy nie jest wyświetlany podczas gry na Lichess.</string>
+    <string name="app_faq_playOpen">Dotknij &lt;b&gt;Graj&lt;/b&gt; na stronie głównej. Zaloguj się przez Lichess, jeśli pojawi się taka prośba.</string>
+    <string name="app_faq_playStart">Dotknij &lt;b&gt;Zacznij rozpoznawanie&lt;/b&gt; pod wideo.</string>
+    <string name="app_faq_broadcastOpen">Dotknij &lt;b&gt;Transmituj&lt;/b&gt; na stronie głównej. Zaloguj się przez Lichess, jeśli pojawi się taka prośba.</string>
+    <string name="app_faq_broadcastStart">Dotknij &lt;b&gt;Nagrywaj&lt;/b&gt; pod wideo, aby zacząć transmisję.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Udostępnij PGN&lt;/b&gt; wysyła partię do innej aplikacji.</string>
+    <string name="app_faq_exportIntro">Po nagraniu lub przesłaniu partii dotknij &lt;b&gt;Lichess&lt;/b&gt; pod przyciskiem &lt;b&gt;Kopiuj PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Otwórz w Lichess&lt;/b&gt; importuje partię na Lichess i otwiera ją w przeglądarce. Nie trzeba się logować.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Dodaj do opracowania&lt;/b&gt; zapisuje partię w jednym z twoich opracowań na Lichess, pod nazwą z bieżącą datą i godziną. Najpierw zaloguj się przez Lichess z tego samego menu lub ze strony głównej. Jeśli lista opracowań jest pusta, utwórz opracowanie na stronie Lichess.</string>
+    <string name="app_faq_offline">Tak. Tryby Nagrywaj i Prześlij działają bez połączenia. Gra, transmisja i wysyłanie partii na Lichess wymagają połączenia, ale PGN możesz skopiować zawsze.</string>
+</resources>

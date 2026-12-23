@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam tahta tanıma modelini yükleyemedi (%1$s).</string>
+    <string name="app_retry">Tekrar dene</string>
+    <string name="app_cameraPermission">ChessCam\'in tahtayı görmek için kameraya ihtiyacı var. Bu mesaj sürekli çıkıyorsa uygulamanın ayarlarından izin ver.</string>
+    <string name="app_allowCamera">Kameraya izin ver</string>
+    <string name="app_openSettings">Ayarları aç</string>
+    <string name="app_switchCamera">Kamerayı değiştir</string>
+    <string name="app_findingBoard">Tahta aranıyor…</string>
+    <string name="app_sharePgn">PGN\'yi paylaş</string>
+    <string name="app_noGames">Devam eden oyun yok</string>
+    <string name="app_illegalMove">Lichess %1$s hamlesini gönderdi, ama bu hamle burada kural dışı</string>
+    <string name="app_signedInAs">%1$s olarak giriş yapıldı</string>
+    <string name="app_engineFailed">Stockfish bu telefonda çalıştırılamıyor.</string>
+    <string name="app_faq_videos">Evet. YouTube\'daki &lt;videos&gt;\"How to use ChessCam\" oynatma listesinde&lt;/videos&gt; her mod için kısa bir video var. Videolar web uygulamasını gösterir, bu yüzden bazı düğmeler burada farklı görünür.</string>
+    <string name="app_faq_cameraFound">ChessCam tahtayı kendisi bulur. Bulduğunda videoda tahtanın çevresine bir çerçeve çizilir.</string>
+    <string name="app_faq_cameraSwitch">Arka ve ön kamera arasında geçiş yapmak için algılama duraklatılmışken &lt;b&gt;Kamerayı değiştir&lt;/b&gt; düğmesine dokun.</string>
+    <string name="app_faq_recordOpen">Ana sayfada &lt;b&gt;Kaydet&lt;/b&gt; düğmesine dokun.</string>
+    <string name="app_faq_recordStart">Kaydı başlatmak için videonun altındaki &lt;b&gt;Kaydet&lt;/b&gt; düğmesine dokun. Duraklatmak için &lt;b&gt;Duraklat&lt;/b&gt; düğmesine dokun.</string>
+    <string name="app_faq_recordReset">En baştan başlamak için videonun altındaki &lt;b&gt;Başlangıç konumuna sıfırla&lt;/b&gt; düğmesine dokun, sonra onaylamak için tekrar dokun.</string>
+    <string name="app_faq_uploadOpen">Ana sayfada &lt;b&gt;Yükle&lt;/b&gt; düğmesine dokun.</string>
+    <string name="app_faq_uploadChoose">&lt;b&gt;Video seç&lt;/b&gt;\'e dokun ve oyunun videosunu seç. Telefonunun oynatabildiği her biçim çalışmalıdır.</string>
+    <string name="app_faq_uploadStart">Hamleleri algılamaya başlamak için videonun altındaki &lt;b&gt;Oynat&lt;/b&gt; düğmesine dokun.</string>
+    <string name="app_faq_uploadSeek">Videoda ilerlemek için ilerleme çubuğunu kullan. &lt;b&gt;Başlangıç konumuna sıfırla&lt;/b&gt; düğmesi videonun yerini değiştirmeden oyunu sıfırlar.</string>
+    <string name="app_faq_uploadEval">Videonun yanındaki çubuk Stockfish\'in konum değerlendirmesini gösterir. Yükle\'yi açtığında açık, Kaydet ya da Yayın\'ı açtığında kapalıdır, çünkü tahtadaki oyuncular onu görebilir. Tahtanın altındaki &lt;b&gt;Motor değerlendirmesi&lt;/b&gt; ile değiştir. Lichess\'te oynarken asla gösterilmez.</string>
+    <string name="app_faq_playOpen">Ana sayfada &lt;b&gt;Oyna&lt;/b&gt; düğmesine dokun. İstenirse Lichess ile giriş yap.</string>
+    <string name="app_faq_playStart">Videonun altındaki &lt;b&gt;Algılamayı başlat&lt;/b&gt; düğmesine dokun.</string>
+    <string name="app_faq_broadcastOpen">Ana sayfada &lt;b&gt;Yayın&lt;/b&gt; düğmesine dokun. İstenirse Lichess ile giriş yap.</string>
+    <string name="app_faq_broadcastStart">Yayını başlatmak için videonun altındaki &lt;b&gt;Kaydet&lt;/b&gt; düğmesine dokun.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;PGN\'yi paylaş&lt;/b&gt; düğmesi oyunu başka bir uygulamaya gönderir.</string>
+    <string name="app_faq_exportIntro">Bir oyunu kaydettikten ya da yükledikten sonra &lt;b&gt;PGN\'yi kopyala&lt;/b&gt; düğmesinin altındaki &lt;b&gt;Lichess&lt;/b&gt; düğmesine dokun:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Lichess\'te aç&lt;/b&gt; oyunu Lichess\'e aktarır ve tarayıcında açar. Giriş yapman gerekmez.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Çalışmaya ekle&lt;/b&gt; oyunu Lichess çalışmalarından birine, o anki tarih ve saatle adlandırarak kaydeder. Önce aynı menüden ya da ana sayfadan Lichess ile giriş yap. Hiç çalışma listelenmiyorsa Lichess sitesinde bir tane oluştur.</string>
+    <string name="app_faq_offline">Evet. Kaydet ve Yükle bağlantı olmadan çalışır. Oynamak, yayınlamak ve oyunları Lichess\'e göndermek bağlantı gerektirir, ama PGN\'yi yine de kopyalayabilirsin.</string>
+</resources>

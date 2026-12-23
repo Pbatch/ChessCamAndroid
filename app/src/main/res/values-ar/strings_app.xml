@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">تعذّر على ChessCam تحميل نموذج التعرّف على الرقعة (%1$s).</string>
+    <string name="app_retry">حاول مرة أخرى</string>
+    <string name="app_cameraPermission">يحتاج ChessCam إلى الكاميرا لرؤية الرقعة. إذا استمر ظهور هذه الرسالة، فاسمح بها في إعدادات التطبيق.</string>
+    <string name="app_allowCamera">السماح بالكاميرا</string>
+    <string name="app_openSettings">فتح الإعدادات</string>
+    <string name="app_switchCamera">تبديل الكاميرا</string>
+    <string name="app_findingBoard">جارٍ البحث عن الرقعة…</string>
+    <string name="app_sharePgn">مشاركة PGN</string>
+    <string name="app_noGames">لا توجد مباريات جارية</string>
+    <string name="app_illegalMove">أرسل Lichess النقلة %1$s، وهي غير قانونية هنا</string>
+    <string name="app_signedInAs">تم تسجيل الدخول باسم %1$s</string>
+    <string name="app_engineFailed">تعذّر تشغيل Stockfish على هذا الهاتف.</string>
+    <string name="app_faq_videos">نعم. تحتوي &lt;videos&gt;قائمة التشغيل \"How to use ChessCam\"&lt;/videos&gt; على YouTube على فيديو قصير لكل وضع. تعرض الفيديوهات تطبيق الويب، لذا تبدو بعض الأزرار مختلفة هنا.</string>
+    <string name="app_faq_cameraFound">يجد ChessCam الرقعة بنفسه. وبعد أن يجدها، يُرسم إطار حولها على الفيديو.</string>
+    <string name="app_faq_cameraSwitch">للتبديل بين الكاميرا الخلفية والأمامية، اضغط على &lt;b&gt;تبديل الكاميرا&lt;/b&gt; أثناء إيقاف الاكتشاف مؤقتًا.</string>
+    <string name="app_faq_recordOpen">اضغط على &lt;b&gt;تسجيل&lt;/b&gt; في الصفحة الرئيسية.</string>
+    <string name="app_faq_recordStart">اضغط على &lt;b&gt;تسجيل&lt;/b&gt; أسفل الفيديو لبدء التسجيل. اضغط على &lt;b&gt;إيقاف مؤقت&lt;/b&gt; للإيقاف المؤقت.</string>
+    <string name="app_faq_recordReset">للبدء من جديد، اضغط على &lt;b&gt;إعادة إلى وضعية البداية&lt;/b&gt; أسفل الفيديو، ثم اضغط عليه مرة أخرى للتأكيد.</string>
+    <string name="app_faq_uploadOpen">اضغط على &lt;b&gt;رفع&lt;/b&gt; في الصفحة الرئيسية.</string>
+    <string name="app_faq_uploadChoose">اضغط على &lt;b&gt;اختر فيديو&lt;/b&gt; واختر فيديو للمباراة. من المفترض أن تعمل أي صيغة يستطيع هاتفك تشغيلها.</string>
+    <string name="app_faq_uploadStart">اضغط على &lt;b&gt;تشغيل&lt;/b&gt; أسفل الفيديو لبدء اكتشاف النقلات.</string>
+    <string name="app_faq_uploadSeek">استخدم شريط التقديم للتنقل في الفيديو. يعيد &lt;b&gt;إعادة إلى وضعية البداية&lt;/b&gt; المباراة إلى البداية دون تغيير موضع الفيديو.</string>
+    <string name="app_faq_uploadEval">يعرض الشريط بجانب الفيديو تقييم Stockfish للوضعية. يكون مفعّلًا عند فتح الرفع، ومعطّلًا عند فتح التسجيل أو البث، لأن اللاعبين على الرقعة قد يرونه. بدّله من &lt;b&gt;تقييم المحرك&lt;/b&gt; أسفل الرقعة. لا يظهر أبدًا أثناء اللعب على Lichess.</string>
+    <string name="app_faq_playOpen">اضغط على &lt;b&gt;لعب&lt;/b&gt; في الصفحة الرئيسية. سجّل الدخول عبر Lichess إذا طُلب منك ذلك.</string>
+    <string name="app_faq_playStart">اضغط على &lt;b&gt;بدء الاكتشاف&lt;/b&gt; أسفل الفيديو.</string>
+    <string name="app_faq_broadcastOpen">اضغط على &lt;b&gt;بث&lt;/b&gt; في الصفحة الرئيسية. سجّل الدخول عبر Lichess إذا طُلب منك ذلك.</string>
+    <string name="app_faq_broadcastStart">اضغط على &lt;b&gt;تسجيل&lt;/b&gt; أسفل الفيديو لبدء البث.</string>
+    <string name="app_faq_saveShare">أما &lt;b&gt;مشاركة PGN&lt;/b&gt; فيرسل المباراة إلى تطبيق آخر.</string>
+    <string name="app_faq_exportIntro">بعد تسجيل مباراة أو رفعها، اضغط على &lt;b&gt;Lichess&lt;/b&gt; أسفل &lt;b&gt;نسخ PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;فتح في Lichess&lt;/b&gt; يستورد المباراة إلى Lichess ويفتحها في متصفحك. لا تحتاج إلى تسجيل الدخول.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;إضافة إلى دراسة&lt;/b&gt; يحفظ المباراة في إحدى دراساتك على Lichess، باسم التاريخ والوقت الحاليين. سجّل الدخول عبر Lichess أولًا، من القائمة نفسها أو من الصفحة الرئيسية. إذا لم تظهر أي دراسات، فأنشئ واحدة على موقع Lichess.</string>
+    <string name="app_faq_offline">نعم. يعمل التسجيل والرفع دون اتصال. يحتاج اللعب والبث وإرسال المباريات إلى Lichess إلى اتصال، لكن يمكنك دائمًا نسخ PGN.</string>
+</resources>

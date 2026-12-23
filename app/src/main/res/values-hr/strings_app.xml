@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_modelFailed">ChessCam nije mogao učitati svoj model za prepoznavanje ploče (%1$s).</string>
+    <string name="app_retry">Pokušaj ponovno</string>
+    <string name="app_cameraPermission">ChessCam treba kameru da bi vidio ploču. Ako se ova poruka stalno pojavljuje, dopusti kameru u postavkama aplikacije.</string>
+    <string name="app_allowCamera">Dopusti kameru</string>
+    <string name="app_openSettings">Otvori postavke</string>
+    <string name="app_switchCamera">Promijeni kameru</string>
+    <string name="app_findingBoard">Traženje ploče…</string>
+    <string name="app_sharePgn">Podijeli PGN</string>
+    <string name="app_noGames">Nema partija u tijeku</string>
+    <string name="app_illegalMove">Lichess je poslao %1$s, što ovdje nije dopušten potez</string>
+    <string name="app_signedInAs">Prijavljeni račun: %1$s</string>
+    <string name="app_engineFailed">Stockfish se ne može pokrenuti na ovom telefonu.</string>
+    <string name="app_faq_videos">Da. &lt;videos&gt;Playlista „How to use ChessCam”&lt;/videos&gt; na YouTubeu ima kratak video za svaki način rada. Videi prikazuju web-aplikaciju, pa neki gumbi ovdje izgledaju drukčije.</string>
+    <string name="app_faq_cameraFound">ChessCam sam pronalazi ploču. Kad je pronađe, na videu se oko nje iscrta okvir.</string>
+    <string name="app_faq_cameraSwitch">Za prebacivanje između stražnje i prednje kamere dodirni &lt;b&gt;Promijeni kameru&lt;/b&gt; dok je prepoznavanje pauzirano.</string>
+    <string name="app_faq_recordOpen">Dodirni &lt;b&gt;Snimi&lt;/b&gt; na početnoj stranici.</string>
+    <string name="app_faq_recordStart">Dodirni &lt;b&gt;Snimi&lt;/b&gt; ispod videa da počneš snimati. Dodirni &lt;b&gt;Pauza&lt;/b&gt; za pauzu.</string>
+    <string name="app_faq_recordReset">Za ponovni početak dodirni &lt;b&gt;Vrati na početnu poziciju&lt;/b&gt; ispod videa, pa dodirni još jednom za potvrdu.</string>
+    <string name="app_faq_uploadOpen">Dodirni &lt;b&gt;Prenesi&lt;/b&gt; na početnoj stranici.</string>
+    <string name="app_faq_uploadChoose">Dodirni &lt;b&gt;Odaberi video&lt;/b&gt; i odaberi video partije. Trebao bi raditi svaki format koji tvoj telefon može reproducirati.</string>
+    <string name="app_faq_uploadStart">Dodirni &lt;b&gt;Pokreni&lt;/b&gt; ispod videa da počne prepoznavanje poteza.</string>
+    <string name="app_faq_uploadSeek">Koristi traku za premotavanje za kretanje kroz video. &lt;b&gt;Vrati na početnu poziciju&lt;/b&gt; vraća partiju na početak bez pomicanja videa.</string>
+    <string name="app_faq_uploadEval">Traka pokraj videa prikazuje Stockfishovu procjenu pozicije. Uključena je kad otvoriš Prenesi, a isključena kad otvoriš Snimi ili Prijenos, jer bi je igrači za pločom mogli vidjeti. Uključi ili isključi je putem &lt;b&gt;Procjena motora&lt;/b&gt; ispod ploče. Nikad se ne prikazuje tijekom igre na Lichessu.</string>
+    <string name="app_faq_playOpen">Dodirni &lt;b&gt;Igraj&lt;/b&gt; na početnoj stranici. Prijavi se putem Lichessa ako se to zatraži.</string>
+    <string name="app_faq_playStart">Dodirni &lt;b&gt;Počni prepoznavanje&lt;/b&gt; ispod videa.</string>
+    <string name="app_faq_broadcastOpen">Dodirni &lt;b&gt;Prijenos&lt;/b&gt; na početnoj stranici. Prijavi se putem Lichessa ako se to zatraži.</string>
+    <string name="app_faq_broadcastStart">Dodirni &lt;b&gt;Snimi&lt;/b&gt; ispod videa da počne prijenos.</string>
+    <string name="app_faq_saveShare">&lt;b&gt;Podijeli PGN&lt;/b&gt; šalje partiju u drugu aplikaciju.</string>
+    <string name="app_faq_exportIntro">Nakon snimanja ili prijenosa partije dodirni &lt;b&gt;Lichess&lt;/b&gt;, ispod &lt;b&gt;Kopiraj PGN&lt;/b&gt;:</string>
+    <string name="app_faq_exportOpen">&lt;b&gt;Otvori na Lichessu&lt;/b&gt; uvozi partiju na Lichess i otvara je u pregledniku. Ne moraš se prijaviti.</string>
+    <string name="app_faq_exportStudy">&lt;b&gt;Dodaj u studiju&lt;/b&gt; sprema partiju u jednu od tvojih Lichess studija, pod nazivom trenutnog datuma i vremena. Najprije se prijavi putem Lichessa iz istog izbornika ili s početne stranice. Ako nema studija, napravi jednu na Lichess stranici.</string>
+    <string name="app_faq_offline">Da. Snimi i Prenesi rade bez veze. Za igru, prijenos i slanje partija na Lichess potrebna je veza, ali PGN uvijek možeš kopirati.</string>
+</resources>
