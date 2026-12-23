@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Strings the web app doesn't have, so not translated yet -->
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="app_name" translatable="false">ChessCam</string>
+    <string name="app_modelFailed">ChessCam could not load its board-recognition model (%1$s).</string>
+    <string name="app_retry">Try again</string>
+    <string name="app_cameraPermission">ChessCam needs the camera to see the board. If this keeps appearing, allow it in the app\'s settings.</string>
+    <string name="app_allowCamera">Allow camera</string>
+    <string name="app_openSettings">Open settings</string>
+    <string name="app_switchCamera">Switch camera</string>
+    <string name="app_findingBoard">Looking for the board…</string>
+    <string name="app_sharePgn">Share PGN</string>
+    <string name="app_noGames">No games in progress</string>
+    <string name="app_illegalMove">Lichess sent %1$s, which is illegal here</string>
+    <string name="app_signedInAs">Signed in as %1$s</string>
+</resources>

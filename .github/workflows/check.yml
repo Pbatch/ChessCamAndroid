@@ -1,0 +1,71 @@
+# What scripts/check.sh runs, a job each so they run side by side, and a release build, as R8 can break what a debug
+# build doesn't show. The Rust core comes from ChessCamRecorder's GitHub Packages, at the version in libs.versions.toml.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  # Reads chesscam-core, which needs a token though it is public
+  packages: read
+
+# A new push to a pull request replaces its last run
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  format:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      KTLINT_VERSION: 1.8.0
+      KTLINT_SHA256: a3fd620207d5c40da6ca789b95e7f823c54e854b7fade7f613e91096a3706d75
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install ktlint
+        run: |
+          curl -sSfLO "https://github.com/pinterest/ktlint/releases/download/$KTLINT_VERSION/ktlint"
+          echo "$KTLINT_SHA256  ktlint" | sha256sum -c
+          chmod +x ktlint
+      - run: ./ktlint --reporter=github-workflow 'app/src/**/*.kt' '*.kts' 'app/*.kts'
+
+  gradle:
+    strategy:
+      # One failing doesn't hide what the others find
+      fail-fast: false
+      matrix:
+        include:
+          - name: test
+            tasks: :app:testDebugUnitTest
+            output: app/build/reports/tests
+          - name: lint
+            tasks: :app:lintDebug
+            output: app/build/reports/lint-results-debug.html
+          - name: build
+            tasks: :app:assembleDebug :app:assembleRelease
+            output: app/build/outputs/apk/debug/app-debug.apk
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@v6
+      - run: ./gradlew ${{ matrix.tasks }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # The reports, or an APK to try on a phone
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() }}
+        with:
+          name: ${{ matrix.name }}
+          path: ${{ matrix.output }}
+          retention-days: 14
